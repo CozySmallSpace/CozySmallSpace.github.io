@@ -1,0 +1,472 @@
+{
+ "site": "https://cozysmallspace.org",
+ "start": "2026-12-31",
+ "first": [
+  {
+   "title": "Compact Cleaning Tools for Small Apartments | CozySmallSpace",
+   "description": "Cleaning tools that do the job and still fit in a tiny closet. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "27_cozy-cleaning-tidying-small-apartments-3.jpg",
+   "alt": "Clean Small, Live Big. Compact cleaning tools that fit in a closet",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Space-Saving Tech for Small Apartments | CozySmallSpace",
+   "description": "Compact gadgets that make small-space living easier. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "28_cozy-smart-home-compact-tech-apartments-3.jpg",
+   "alt": "Tech That Saves Space. Compact gadgets for small apartments",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Small Space Storage Makeover: Go Vertical | CozySmallSpace",
+   "description": "Move storage up the walls and watch your floor space come back. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "29_cozy-vertical-storage-small-space-guide-3.jpg",
+   "alt": "Go Vertical",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Why Your Small Room Feels Gloomy | CozySmallSpace",
+   "description": "A dark small room usually isn't about size. It's about light. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "30_cozy-small-room-lighting-guide-3.jpg",
+   "alt": "Why Does Your Small Room Feel Gloomy?. It's probably the lighting plan",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "Rental Apartment Makeover Ideas | CozySmallSpace",
+   "description": "From plain rental to personal space, with nothing you can't undo. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "31_cozy-renter-friendly-decorating-guide-3.jpg",
+   "alt": "Rental Glow-Up",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Multifunctional Furniture Buying Guide | CozySmallSpace",
+   "description": "The guide to choosing furniture that works harder in a small home. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "32_cozy-multifunctional-furniture-buying-guide-3.jpg",
+   "alt": "One Piece, Three Jobs. Furniture that works harder in a small home",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  },
+  {
+   "title": "See-Everything Pantry Storage for Small Kitchens | CozySmallSpace",
+   "description": "When you can see every jar and can, you stop buying doubles. Our pantry and food storage guide for small apartments covers clear stackable containers, over-the-door racks and space-saving kitchen organizers, with honest pros and cons. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "33_cozy-pantry-food-storage-small-apartments-4.jpg",
+   "alt": "Stop Buying Food You Already Have. A see-everything pantry saves money",
+   "link": "https://cozysmallspace.org/pantry-food-storage-small-apartments.html",
+   "board": "Small Kitchen Storage Ideas"
+  },
+  {
+   "title": "Laundry Mistakes in Small Apartments | CozySmallSpace",
+   "description": "Avoid these common laundry mistakes that make a small space feel cluttered. See our favorite small-space laundry solutions: foldable drying racks, slim laundry carts, collapsible hampers and apartment laundry organization ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "34_cozy-laundry-solutions-small-apartments-4.jpg",
+   "alt": "Small Apartment Laundry Mistakes",
+   "link": "https://cozysmallspace.org/laundry-solutions-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Vertical Plant Stand Ideas for Small Spaces | CozySmallSpace",
+   "description": "Stack, hang and shelve your plants to keep floors clear. Our guide to indoor plants and planters for small apartments covers plant stands, hanging planters and self-watering pots that fit tiny rooms. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "35_cozy-indoor-plants-planters-small-apartments-4.jpg",
+   "alt": "More Plants, Less Floor Space. Go vertical with your greenery",
+   "link": "https://cozysmallspace.org/indoor-plants-planters-small-apartments.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "Rental Wall Makeover Without Nails | CozySmallSpace",
+   "description": "From blank white walls to a gallery wall, without touching a drill. Explore removable wall decor for renters: peel-and-stick wallpaper, no-nail picture hangers, wall decals and damage-free apartment decor ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "36_cozy-wall-decor-removable-art-renters-4.jpg",
+   "alt": "Rental Wall Makeover",
+   "link": "https://cozysmallspace.org/wall-decor-removable-art-renters.html",
+   "board": "Renter-Friendly Decor Ideas"
+  },
+  {
+   "title": "Cleaning Mistakes That Make Small Spaces Cluttered | CozySmallSpace",
+   "description": "Avoid these small-space cleaning mistakes that keep clutter coming back. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "37_cozy-cleaning-tidying-small-apartments-4.jpg",
+   "alt": "Cleaning Mistakes in Small Spaces",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Smart Home Ideas for Renters | CozySmallSpace",
+   "description": "Renting doesn't mean giving up on a smart home. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "38_cozy-smart-home-compact-tech-apartments-4.jpg",
+   "alt": "Can You Have a Smart Home When You Rent?. Yes, and you don't need any wiring",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "The Complete Vertical Storage Guide | CozySmallSpace",
+   "description": "A step-by-step guide to using wall space in a small home. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "39_cozy-vertical-storage-small-space-guide-4.jpg",
+   "alt": "The Vertical Storage Guide. Use every inch, from floor to ceiling",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Lighting Mistakes That Make a Room Look Smaller | CozySmallSpace",
+   "description": "Avoid these lighting mistakes that make a small room look even smaller. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "40_cozy-small-room-lighting-guide-4.jpg",
+   "alt": "Lighting Mistakes That Shrink a Room",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "The Renter's Decorating Guide | CozySmallSpace",
+   "description": "Everything you need to decorate a rental the damage-free way. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "41_cozy-renter-friendly-decorating-guide-4.jpg",
+   "alt": "The Renter's Decorating Guide. Big style, full deposit back",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Space-Saving Multifunctional Furniture Ideas | CozySmallSpace",
+   "description": "In a small home, every piece of furniture should earn its spot. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "42_cozy-multifunctional-furniture-buying-guide-4.jpg",
+   "alt": "Make One Piece Do the Work of Three. The multifunctional furniture guide",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  }
+ ],
+ "cycle": [
+  {
+   "title": "Small Apartment Pantry Organization Ideas | CozySmallSpace",
+   "description": "No walk-in pantry? You can still have an organized kitchen. Our pantry and food storage guide for small apartments covers clear stackable containers, over-the-door racks and space-saving kitchen organizers, with honest pros and cons. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "01_cozy-pantry-food-storage-small-apartments-1.jpg",
+   "alt": "Tiny Kitchen, Organized Pantry. Food storage that fits the space you actually have",
+   "link": "https://cozysmallspace.org/pantry-food-storage-small-apartments.html",
+   "board": "Small Kitchen Storage Ideas"
+  },
+  {
+   "title": "Laundry Solutions for Small Apartments | CozySmallSpace",
+   "description": "Laundry day doesn't have to take over your whole apartment. See our favorite small-space laundry solutions: foldable drying racks, slim laundry carts, collapsible hampers and apartment laundry organization ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "02_cozy-laundry-solutions-small-apartments-1.jpg",
+   "alt": "Laundry Day in a Tiny Apartment. Drying racks, hampers & hacks that fold away",
+   "link": "https://cozysmallspace.org/laundry-solutions-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Indoor Plants & Planters for Small Apartments | CozySmallSpace",
+   "description": "A few plants can make even the smallest apartment feel fresh and alive. Our guide to indoor plants and planters for small apartments covers plant stands, hanging planters and self-watering pots that fit tiny rooms. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "03_cozy-indoor-plants-planters-small-apartments-1.jpg",
+   "alt": "Bring the Green Inside. Planters & plant stands for small apartments",
+   "link": "https://cozysmallspace.org/indoor-plants-planters-small-apartments.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "Damage-Free Wall Decor for Renters | CozySmallSpace",
+   "description": "Make your rental feel personal without a single nail hole. Explore removable wall decor for renters: peel-and-stick wallpaper, no-nail picture hangers, wall decals and damage-free apartment decor ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "04_cozy-wall-decor-removable-art-renters-1.jpg",
+   "alt": "Decorate Without Losing Your Deposit. Removable wall decor for renters",
+   "link": "https://cozysmallspace.org/wall-decor-removable-art-renters.html",
+   "board": "Renter-Friendly Decor Ideas"
+  },
+  {
+   "title": "10-Minute Tidy Routine for Small Apartments | CozySmallSpace",
+   "description": "A quick daily reset that keeps a small apartment from feeling messy. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "05_cozy-cleaning-tidying-small-apartments-1.jpg",
+   "alt": "A 10-Minute Small Apartment Reset",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Smart Home Upgrades for Small Apartments | CozySmallSpace",
+   "description": "Smart upgrades for renters that plug in and pack up when you move. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "06_cozy-smart-home-compact-tech-apartments-1.jpg",
+   "alt": "Small Apartment, Smart Upgrades. No wiring, no landlord call",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Vertical Storage Ideas for Small Spaces | CozySmallSpace",
+   "description": "The extra storage you need is probably right above your head. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "07_cozy-vertical-storage-small-space-guide-1.jpg",
+   "alt": "Look Up. Your Storage Is on the Walls.. The vertical storage guide",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Small Room Lighting Guide | CozySmallSpace",
+   "description": "The right lighting can make a small room look bigger and feel cozier. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "08_cozy-small-room-lighting-guide-1.jpg",
+   "alt": "Light a Small Room the Right Way. The small room lighting guide",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "Renter-Friendly Decorating Ideas | CozySmallSpace",
+   "description": "Make your rental feel like yours without risking the deposit. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "09_cozy-renter-friendly-decorating-guide-1.jpg",
+   "alt": "Make Your Rental Feel Like Home. Big style, zero damage",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Is Multifunctional Furniture Worth It? | CozySmallSpace",
+   "description": "Sofa beds, storage ottomans, wall beds: here's how to tell which ones are worth it. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "10_cozy-multifunctional-furniture-buying-guide-1.jpg",
+   "alt": "Is Multifunctional Furniture Worth It?. What to check before you buy",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  },
+  {
+   "title": "Small Space Living Guides & Tips | CozySmallSpace",
+   "description": "All our small apartment guides in one place. Browse all CozySmallSpace guides for small apartment living: storage ideas, lighting, renter-friendly decor and multifunctional furniture. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "11_cozy-tips-and-guides-1.jpg",
+   "alt": "Small Space Living Guides. Storage, lighting & renter-friendly tips in one place",
+   "link": "https://cozysmallspace.org/tips-and-guides.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "Pantry Fixes for a Small Kitchen | CozySmallSpace",
+   "description": "Four easy pantry upgrades that make a small kitchen feel twice as roomy. Our pantry and food storage guide for small apartments covers clear stackable containers, over-the-door racks and space-saving kitchen organizers, with honest pros and cons. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "12_cozy-pantry-food-storage-small-apartments-2.jpg",
+   "alt": "Pantry Fixes for a Small Kitchen",
+   "link": "https://cozysmallspace.org/pantry-food-storage-small-apartments.html",
+   "board": "Small Kitchen Storage Ideas"
+  },
+  {
+   "title": "Small-Space Laundry Essentials Checklist | CozySmallSpace",
+   "description": "The four laundry tools that earn their spot in a small apartment. See our favorite small-space laundry solutions: foldable drying racks, slim laundry carts, collapsible hampers and apartment laundry organization ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "13_cozy-laundry-solutions-small-apartments-2.jpg",
+   "alt": "Small-Space Laundry Essentials",
+   "link": "https://cozysmallspace.org/laundry-solutions-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Indoor Plant Ideas for Low-Light Apartments | CozySmallSpace",
+   "description": "Not every apartment gets sunshine, but you can still grow a green corner. Our guide to indoor plants and planters for small apartments covers plant stands, hanging planters and self-watering pots that fit tiny rooms. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "14_cozy-indoor-plants-planters-small-apartments-2.jpg",
+   "alt": "Low Light? Pick the Right Plant.. Greenery ideas for dim apartments and small rooms",
+   "link": "https://cozysmallspace.org/indoor-plants-planters-small-apartments.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "Renter-Friendly Removable Wall Art Ideas | CozySmallSpace",
+   "description": "Wall art that goes up easily and comes down clean when you move. Explore removable wall decor for renters: peel-and-stick wallpaper, no-nail picture hangers, wall decals and damage-free apartment decor ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "15_cozy-wall-decor-removable-art-renters-2.jpg",
+   "alt": "Renter-Friendly Wall Art. Removable decor that looks permanent",
+   "link": "https://cozysmallspace.org/wall-decor-removable-art-renters.html",
+   "board": "Renter-Friendly Decor Ideas"
+  },
+  {
+   "title": "Why Small Apartments Get Messy Fast | CozySmallSpace",
+   "description": "In a small space, a little clutter shows up fast. Here's how to stay ahead of it. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "16_cozy-cleaning-tidying-small-apartments-2.jpg",
+   "alt": "Why Does a Small Space Get Messy So Fast?. And the tools that keep it under control",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Renter-Friendly Smart Home Ideas | CozySmallSpace",
+   "description": "Four smart home upgrades that work in a rental apartment. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "17_cozy-smart-home-compact-tech-apartments-2.jpg",
+   "alt": "Renter-Friendly Smart Home Ideas",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Vertical Storage Ideas for Small Apartments | CozySmallSpace",
+   "description": "Four vertical storage ideas that free up floor space fast. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "18_cozy-vertical-storage-small-space-guide-2.jpg",
+   "alt": "Vertical Storage Ideas",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "How to Layer Lighting in a Small Room | CozySmallSpace",
+   "description": "Three layers of light make a small room feel bigger and warmer. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "19_cozy-small-room-lighting-guide-2.jpg",
+   "alt": "Layer Your Lighting",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "Renter-Friendly Decor Swaps That Look Expensive | CozySmallSpace",
+   "description": "Four easy rental swaps that change the whole feel of a room. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "20_cozy-renter-friendly-decorating-guide-2.jpg",
+   "alt": "Renter-Friendly Decor Swaps",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Multifunctional Furniture Buying Checklist | CozySmallSpace",
+   "description": "A quick checklist before you buy furniture that has to do two jobs. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "21_cozy-multifunctional-furniture-buying-guide-2.jpg",
+   "alt": "Before You Buy Multifunctional Furniture",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  },
+  {
+   "title": "Small Space Living Basics: Start Here | CozySmallSpace",
+   "description": "New to small-space living? Start with these four basics. Browse all CozySmallSpace guides for small apartment living: storage ideas, lighting, renter-friendly decor and multifunctional furniture. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "22_cozy-tips-and-guides-2.jpg",
+   "alt": "Start Here: Small Space Basics",
+   "link": "https://cozysmallspace.org/tips-and-guides.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "No Pantry? Small Kitchen Food Storage Ideas | CozySmallSpace",
+   "description": "Every inch of a tiny kitchen can work harder, including the back of a door. Our pantry and food storage guide for small apartments covers clear stackable containers, over-the-door racks and space-saving kitchen organizers, with honest pros and cons. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "23_cozy-pantry-food-storage-small-apartments-3.jpg",
+   "alt": "No Pantry? No Problem.. Where to store food when your kitchen has no cupboard space",
+   "link": "https://cozysmallspace.org/pantry-food-storage-small-apartments.html",
+   "board": "Small Kitchen Storage Ideas"
+  },
+  {
+   "title": "Small Apartment Laundry Makeover Ideas | CozySmallSpace",
+   "description": "Swap the clothes-on-every-chair look for one tidy laundry corner. See our favorite small-space laundry solutions: foldable drying racks, slim laundry carts, collapsible hampers and apartment laundry organization ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "24_cozy-laundry-solutions-small-apartments-3.jpg",
+   "alt": "From Laundry Chaos to Calm",
+   "link": "https://cozysmallspace.org/laundry-solutions-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Plant Corner Ideas for Small Rooms | CozySmallSpace",
+   "description": "Four ways to fit more plants into a small room without losing floor space. Our guide to indoor plants and planters for small apartments covers plant stands, hanging planters and self-watering pots that fit tiny rooms. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "25_cozy-indoor-plants-planters-small-apartments-3.jpg",
+   "alt": "Plant Corner Ideas for Tiny Rooms",
+   "link": "https://cozysmallspace.org/indoor-plants-planters-small-apartments.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "No-Nail Wall Decor Ideas for Apartments | CozySmallSpace",
+   "description": "Four no-nail ways to decorate bare apartment walls. Explore removable wall decor for renters: peel-and-stick wallpaper, no-nail picture hangers, wall decals and damage-free apartment decor ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "26_cozy-wall-decor-removable-art-renters-3.jpg",
+   "alt": "No-Nail Wall Decor Ideas",
+   "link": "https://cozysmallspace.org/wall-decor-removable-art-renters.html",
+   "board": "Renter-Friendly Decor Ideas"
+  },
+  {
+   "title": "Compact Cleaning Tools for Small Apartments | CozySmallSpace",
+   "description": "Cleaning tools that do the job and still fit in a tiny closet. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "27_cozy-cleaning-tidying-small-apartments-3.jpg",
+   "alt": "Clean Small, Live Big. Compact cleaning tools that fit in a closet",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Space-Saving Tech for Small Apartments | CozySmallSpace",
+   "description": "Compact gadgets that make small-space living easier. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "28_cozy-smart-home-compact-tech-apartments-3.jpg",
+   "alt": "Tech That Saves Space. Compact gadgets for small apartments",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Small Space Storage Makeover: Go Vertical | CozySmallSpace",
+   "description": "Move storage up the walls and watch your floor space come back. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "29_cozy-vertical-storage-small-space-guide-3.jpg",
+   "alt": "Go Vertical",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Why Your Small Room Feels Gloomy | CozySmallSpace",
+   "description": "A dark small room usually isn't about size. It's about light. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "30_cozy-small-room-lighting-guide-3.jpg",
+   "alt": "Why Does Your Small Room Feel Gloomy?. It's probably the lighting plan",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "Rental Apartment Makeover Ideas | CozySmallSpace",
+   "description": "From plain rental to personal space, with nothing you can't undo. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "31_cozy-renter-friendly-decorating-guide-3.jpg",
+   "alt": "Rental Glow-Up",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Multifunctional Furniture Buying Guide | CozySmallSpace",
+   "description": "The guide to choosing furniture that works harder in a small home. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "32_cozy-multifunctional-furniture-buying-guide-3.jpg",
+   "alt": "One Piece, Three Jobs. Furniture that works harder in a small home",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  },
+  {
+   "title": "See-Everything Pantry Storage for Small Kitchens | CozySmallSpace",
+   "description": "When you can see every jar and can, you stop buying doubles. Our pantry and food storage guide for small apartments covers clear stackable containers, over-the-door racks and space-saving kitchen organizers, with honest pros and cons. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "33_cozy-pantry-food-storage-small-apartments-4.jpg",
+   "alt": "Stop Buying Food You Already Have. A see-everything pantry saves money",
+   "link": "https://cozysmallspace.org/pantry-food-storage-small-apartments.html",
+   "board": "Small Kitchen Storage Ideas"
+  },
+  {
+   "title": "Laundry Mistakes in Small Apartments | CozySmallSpace",
+   "description": "Avoid these common laundry mistakes that make a small space feel cluttered. See our favorite small-space laundry solutions: foldable drying racks, slim laundry carts, collapsible hampers and apartment laundry organization ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "34_cozy-laundry-solutions-small-apartments-4.jpg",
+   "alt": "Small Apartment Laundry Mistakes",
+   "link": "https://cozysmallspace.org/laundry-solutions-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Vertical Plant Stand Ideas for Small Spaces | CozySmallSpace",
+   "description": "Stack, hang and shelve your plants to keep floors clear. Our guide to indoor plants and planters for small apartments covers plant stands, hanging planters and self-watering pots that fit tiny rooms. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "35_cozy-indoor-plants-planters-small-apartments-4.jpg",
+   "alt": "More Plants, Less Floor Space. Go vertical with your greenery",
+   "link": "https://cozysmallspace.org/indoor-plants-planters-small-apartments.html",
+   "board": "Small Space Decor Ideas"
+  },
+  {
+   "title": "Rental Wall Makeover Without Nails | CozySmallSpace",
+   "description": "From blank white walls to a gallery wall, without touching a drill. Explore removable wall decor for renters: peel-and-stick wallpaper, no-nail picture hangers, wall decals and damage-free apartment decor ideas. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "36_cozy-wall-decor-removable-art-renters-4.jpg",
+   "alt": "Rental Wall Makeover",
+   "link": "https://cozysmallspace.org/wall-decor-removable-art-renters.html",
+   "board": "Renter-Friendly Decor Ideas"
+  },
+  {
+   "title": "Cleaning Mistakes That Make Small Spaces Cluttered | CozySmallSpace",
+   "description": "Avoid these small-space cleaning mistakes that keep clutter coming back. Our small apartment cleaning guide covers compact vacuums, slim storage for cleaning supplies and tidying routines that keep a tiny home clutter-free. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "37_cozy-cleaning-tidying-small-apartments-4.jpg",
+   "alt": "Cleaning Mistakes in Small Spaces",
+   "link": "https://cozysmallspace.org/cleaning-tidying-small-apartments.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Smart Home Ideas for Renters | CozySmallSpace",
+   "description": "Renting doesn't mean giving up on a smart home. Discover renter-friendly smart home tech for small apartments: smart plugs, plug-in smart bulbs, compact speakers and no-wiring gadgets. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "38_cozy-smart-home-compact-tech-apartments-4.jpg",
+   "alt": "Can You Have a Smart Home When You Rent?. Yes, and you don't need any wiring",
+   "link": "https://cozysmallspace.org/smart-home-compact-tech-apartments.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "The Complete Vertical Storage Guide | CozySmallSpace",
+   "description": "A step-by-step guide to using wall space in a small home. Our vertical storage guide shows how to use wall space in a small apartment with tall shelving, over-the-door organizers, pegboards and stackable bins. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "39_cozy-vertical-storage-small-space-guide-4.jpg",
+   "alt": "The Vertical Storage Guide. Use every inch, from floor to ceiling",
+   "link": "https://cozysmallspace.org/vertical-storage-small-space-guide.html",
+   "board": "Small Space Storage & Organization"
+  },
+  {
+   "title": "Lighting Mistakes That Make a Room Look Smaller | CozySmallSpace",
+   "description": "Avoid these lighting mistakes that make a small room look even smaller. Our small room lighting guide explains how to layer ambient, task and accent lighting so a tiny bedroom or studio feels brighter and bigger. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "40_cozy-small-room-lighting-guide-4.jpg",
+   "alt": "Lighting Mistakes That Shrink a Room",
+   "link": "https://cozysmallspace.org/small-room-lighting-guide.html",
+   "board": "Small Apartment Lighting Ideas"
+  },
+  {
+   "title": "The Renter's Decorating Guide | CozySmallSpace",
+   "description": "Everything you need to decorate a rental the damage-free way. Our renter-friendly decorating guide is full of damage-free apartment decor ideas: plug-in sconces, peel-and-stick upgrades, rugs and curtain swaps. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "41_cozy-renter-friendly-decorating-guide-4.jpg",
+   "alt": "The Renter's Decorating Guide. Big style, full deposit back",
+   "link": "https://cozysmallspace.org/renter-friendly-decorating-guide.html",
+   "board": "Renter-Friendly Apartment Ideas"
+  },
+  {
+   "title": "Space-Saving Multifunctional Furniture Ideas | CozySmallSpace",
+   "description": "In a small home, every piece of furniture should earn its spot. Our multifunctional furniture buying guide covers sofa beds, storage ottomans, wall beds and drop-leaf tables, plus what to check before you buy. Save this pin and tap through for the full guide on CozySmallSpace.",
+   "image": "42_cozy-multifunctional-furniture-buying-guide-4.jpg",
+   "alt": "Make One Piece Do the Work of Three. The multifunctional furniture guide",
+   "link": "https://cozysmallspace.org/multifunctional-furniture-buying-guide.html",
+   "board": "Multi-Functional Furniture for Small Spaces"
+  }
+ ]
+}
