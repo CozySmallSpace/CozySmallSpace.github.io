@@ -12,6 +12,8 @@ Q = json.load(open(os.path.join(ROOT, "pins", "pins-queue.json"), encoding="utf-
 SITE, START = Q["site"], dt.date.fromisoformat(Q["start"])
 FIRST, CYCLE = Q["first"], Q["cycle"]
 KEEP = 30
+SEEDS_FILE = os.path.join(ROOT, "pins", "seeds.json")
+SEEDS = json.load(open(SEEDS_FILE, encoding="utf-8")) if os.path.exists(SEEDS_FILE) else []
 
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -25,6 +27,10 @@ today = dt.datetime.now(dt.timezone.utc).date()
 n = (today - START).days
 boards = {p["board"] for p in FIRST + CYCLE}
 items = {b: [] for b in boards}
+# one permanent starter item per board (Pinterest refuses to connect an empty feed)
+for s in SEEDS:
+    when = dt.datetime.fromisoformat(s["date"] + "T06:00:00+00:00")
+    items.setdefault(s["board"], []).append((when, s, s["link"]))
 for k in range(0, n + 1):
     p, tag = item(k)
     code = p["image"].rsplit(".", 1)[0] + tag
@@ -38,7 +44,7 @@ for b, its in items.items():
     out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n<channel>\n'
            f'<title>{E(b)}</title>\n<link>{SITE}/</link>\n<description>{E(b)} pins</description>\n<language>en-us</language>\n']
     for when, p, link in its:
-        img = f'{SITE}/pins/{p["image"]}'
+        img = p["image"] if p["image"].startswith("http") else f'{SITE}/pins/{p["image"]}'
         out.append(f'<item>\n<title>{E(p["title"])}</title>\n<link>{E(link)}</link>\n<guid isPermaLink="false">{E(link)}</guid>\n'
                    f'<pubDate>{format_datetime(when)}</pubDate>\n<description>{E(p["description"])}</description>\n'
                    f'<enclosure url="{img}" type="image/jpeg" length="0"/>\n<media:content url="{img}" medium="image" type="image/jpeg"/>\n</item>\n')
