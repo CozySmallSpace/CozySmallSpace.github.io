@@ -1,25 +1,25 @@
-name: NOK fix (produs Amazon stricat)
+name: NOK fix (produse Amazon stricate)
 on:
-  issues:
-    types: [opened]
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
 permissions:
   contents: write
-  issues: write
 concurrency:
   group: nok-fix
   cancel-in-progress: false
 jobs:
   fix:
-    if: startsWith(github.event.issue.title, 'NOK')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Replace broken product link
+      - name: Replace products marked NOK on /admin
         env:
-          GH_TOKEN: ${{ github.token }}
-          NOK_ALLOWED: CozySmallSpace,glowroutine
+          NOK_TOPIC: cozyglow-nok-9dbd83fc4789e45a
+          NOK_PIN_SHA256: 7e41c34e3eeaf765e6af98aab899d2978d1aae73f48936f24b42e3465d927e25
+          SITE_HOST: cozysmallspace.org
           SITE_TAG: cozysmalls0e4-20
         run: python .github/scripts/nok_fix.py
