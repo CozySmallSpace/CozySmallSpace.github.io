@@ -253,17 +253,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/de/sitzbank-mit-stauraum-flur.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cozysmallspace.org/de/klebehaken-ohne-bohren.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cozysmallspace.org/de/wandregale-ohne-bohren.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -273,17 +263,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/de/kleines-ecksofa-kleines-wohnzimmer.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cozysmallspace.org/de/klebehaken-ohne-bohren.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cozysmallspace.org/fr/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -293,17 +273,52 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/fr/armoire-penderie-petite-chambre.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cozysmallspace.org/fr/lit-avec-rangement-gain-de-place.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/fr/tringle-a-rideau-sans-percer.html</loc>
+    <loc>https://cozysmallspace.org/de/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/tv-boards-kleines-wohnzimmer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/kleiderschrank-kleines-zimmer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/platzsparende-betten-mit-stauraum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/gardinenstange-ohne-bohren.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/fr/etagere-murale-sans-percer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/fr/banc-de-rangement-entree.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/fr/petit-canape-d-angle-petit-salon.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/fr/crochets-adhesifs-sans-percer.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -349,6 +364,51 @@
   </url>
   <url>
     <loc>https://cozysmallspace.org/de/gardinenstange-ohne-bohren.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/estanterias-de-pared-sin-taladrar.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/mueble-tv-salon-pequeno.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/banco-zapatero-recibidor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/armario-ropero-habitacion-pequena.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/sofa-rinconera-pequeno-salon.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/cama-con-almacenaje-ahorra-espacio.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/ganchos-adhesivos-sin-taladrar.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/barra-cortina-sin-taladrar.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
