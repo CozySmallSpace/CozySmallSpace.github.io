@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JDT662GT5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+
+  gtag("config", "G-3JDT662GT5");
+</script>
+<!-- Affiliate link click tracking -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a.buy-btn');
+    if (!link) return;
+    var node = link.closest('.buy-row');
+    node = node ? node.previousElementSibling : link.previousElementSibling;
+    var prodTitle = '';
+    while (node) {
+      if (node.classList && node.classList.contains('prod-title')) {
+        prodTitle = node.textContent.replace(/\s+/g, ' ').trim();
+        break;
+      }
+      node = node.previousElementSibling;
+    }
+    if (typeof gtag === 'function') {
+      gtag('event', 'affiliate_click', {
+        item_name: prodTitle || document.title,
+        link_url: link.href,
+        page_path: location.pathname
+      });
+    }
+  }, true);
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aménager un petit appartement : guides rangement &amp; meubles sans percer – CozySmallSpace</title>
+<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Guides pour petits appartements et locations : étagères sans percer, meubles TV, lits avec rangement, petits canapés d&#x27;angle et plus, comparés selon ce qui compte vraiment au quotidien.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=30">
+<link rel="canonical" href="https://cozysmallspace.org/fr/">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/">
+<link rel="alternate" hreflang="pl" href="https://cozysmallspace.org/pl/">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/">
+<style>
+  .article-body{max-width:720px;margin:0 auto;padding:36px 20px 70px;}
+  .article-body h1{font-size:30px;line-height:1.3;margin:0 0 8px;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:22px;}
+  .intro{font-size:16.5px;color:#3d372f;}
+  .disclosure-inline{
+    background:#f1ece3;border-left:3px solid var(--accent);
+    padding:10px 14px;font-size:13px;color:var(--muted);
+    margin:20px 0 32px;border-radius:4px;
+  }
+  h2.prod-title{font-size:19px;margin:36px 0 12px;padding-top:18px;border-top:1px solid var(--border);}
+  h2.prod-title:first-of-type{border-top:none;padding-top:0;}
+  .budget-tag{
+    display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;
+    letter-spacing:0.4px;padding:3px 10px;border-radius:20px;margin-bottom:10px;
+  }
+  .budget-tag.low{background:#e8f0e8;color:#3d7a4d;}
+  .budget-tag.mid{background:#eef4fb;color:#2f5f9e;}
+  .budget-tag.high{background:#fff6ea;color:#a5730f;}
+  .prod-facts{font-size:14.5px;margin:0 0 12px;}
+  .prod-facts li{margin-bottom:4px;}
+  .your-take{
+    background:#eef4fb;border:1.5px solid #7fa8d9;border-radius:10px;
+    padding:14px 18px;margin:14px 0;font-size:14px;
+  }
+  .your-take .label{font-weight:700;color:#2f5f9e;font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px;}
+  .buy-row{margin:16px 0 8px;}
+  .buy-btn{
+    display:inline-block;
+    background:linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color:#fff;text-decoration:none;
+    font-size:14.5px;font-weight:700;
+    padding:12px 28px;border-radius:10px;
+    box-shadow:0 6px 16px rgba(201,111,74,0.3);
+    transition:transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+  .buy-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(201,111,74,0.4);
+    filter:brightness(1.05);
+  }
+  .buy-btn:active{transform:translateY(0);}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CozySmallSpace",
+  "url": "https://cozysmallspace.org/fr/",
+  "inLanguage": "fr"
+}
+</script>
+</head>
+<body>
+
+<div class="disclosure-banner">
+  Contient des liens affiliés : nous pouvons toucher une commission, sans coût pour vous. <a href="/affiliate-disclosure.html">En savoir plus</a>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/fr/" class="logo">CozySmallSpace</a>
+    <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="main-nav">
+      <a href="/fr/">Accueil</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-btn" type="button">Guides &#9662;</button>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-col">
+            <a href="/fr/etagere-murale-sans-percer.html">Étagères murales sans percer</a>
+            <a href="/fr/meuble-tv-petit-salon.html">Meubles TV pour petit salon</a>
+            <a href="/fr/banc-de-rangement-entree.html">Bancs de rangement pour l'entrée</a>
+            <a href="/fr/armoire-penderie-petite-chambre.html">Armoires et penderies compactes</a>
+            <a href="/fr/petit-canape-d-angle-petit-salon.html">Petits canapés d'angle</a>
+            <a href="/fr/lit-avec-rangement-gain-de-place.html">Lits avec rangement</a>
+            <a href="/fr/crochets-adhesifs-sans-percer.html">Crochets adhésifs sans percer</a>
+            <a href="/fr/tringle-a-rideau-sans-percer.html">Tringles à rideau sans percer</a>
+          </div>
+        </div>
+      </div>
+      <a href="/affiliate-disclosure.html">Liens affiliés</a>
+      <a href="/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article-body">
+  <h1>Aménager un petit appartement, intelligemment</h1>
+  <div class="meta">Des conseils d'achat honnêtes pour les petits espaces et les locations</div>
+  <p class="intro">CozySmallSpace vous aide à transformer quelques mètres carrés en un vrai cocon, sans trous dans les murs et sans meubles qui écrasent la pièce. Dans chaque guide, nous comparons une poignée de produits selon la charge supportée, les dimensions et l'usage au quotidien, et nous vous disons franchement lequel convient à quelle situation.</p>
+  <div class="disclosure-inline">À noter : les liens produits mènent vers Amazon. Si vous cliquez depuis la France, vous êtes redirigé autant que possible vers Amazon.fr. Disponibilité et prix peuvent varier selon le pays.</div>
+  <div class="related-section">
+    <h2>Nos guides en français</h2>
+    <div class="related-grid">
+    <a href="/fr/etagere-murale-sans-percer.html" class="related-card" style="display:block"><img src="/no-drill-wall-shelves.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Étagères murales sans percer</strong><br><small style="font-weight:400;color:var(--muted)">Étagère murale sans percer pour locataires : modèles adhésifs et à double fixation comparés selon la charge (en kg), le type de fixation et le budget.</small><span>Lire le guide →</span></a>
+    <a href="/fr/meuble-tv-petit-salon.html" class="related-card" style="display:block"><img src="/tv-stands-media-consoles.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Meubles TV pour petit salon</strong><br><small style="font-weight:400;color:var(--muted)">Le bon meuble TV pour un petit salon : bancs TV compacts, meubles TV d'angle et meubles TV suspendus qui accueillent la télé et du vrai rangement sans encombrer la pièce.</small><span>Lire le guide →</span></a>
+    <a href="/fr/banc-de-rangement-entree.html" class="related-card" style="display:block"><img src="/entryway-storage-benches.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Bancs de rangement pour l'entrée</strong><br><small style="font-weight:400;color:var(--muted)">Banc à chaussures, vestiaire avec banc ou pouf coffre : de quoi transformer une petite entrée en vrai coin pour chaussures, manteaux et objets du quotidien.</small><span>Lire le guide →</span></a>
+    <a href="/fr/armoire-penderie-petite-chambre.html" class="related-card" style="display:block"><img src="/compact-wardrobes-closet-systems.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Armoires et penderies compactes</strong><br><small style="font-weight:400;color:var(--muted)">La bonne armoire pour une petite chambre : penderies mobiles avec housse, armoires en bois et systèmes de dressing qui ajoutent de la vraie place pour suspendre et ranger, sans dressing walk-in.</small><span>Lire le guide →</span></a>
+    <a href="/fr/petit-canape-d-angle-petit-salon.html" class="related-card" style="display:block"><img src="/compact-sectional-sofas-small-living-rooms.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Petits canapés d'angle</strong><br><small style="font-weight:400;color:var(--muted)">Petits canapés d'angle en L et canapés modulables pour petits salons, de la méridienne réversible au canapé convertible : un vrai coin salon sans encombrement.</small><span>Lire le guide →</span></a>
+    <a href="/fr/lit-avec-rangement-gain-de-place.html" class="related-card" style="display:block"><img src="/space-saving-beds-with-storage.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Lits avec rangement</strong><br><small style="font-weight:400;color:var(--muted)">Lit avec rangement pour petite chambre : lits plateforme à tiroirs, têtes de lit avec étagères et lits de jour multifonctions qui exploitent l'espace sous le lit.</small><span>Lire le guide →</span></a>
+    <a href="/fr/crochets-adhesifs-sans-percer.html" class="related-card" style="display:block"><img src="/command-hooks-adhesive-wall-organizers.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Crochets adhésifs sans percer</strong><br><small style="font-weight:400;color:var(--muted)">Crochets adhésifs et rangements muraux sans percer, assez solides pour manteaux, sacs et ustensiles de cuisine : aucun trou de clou, retrait sans trace, dépôt de garantie préservé.</small><span>Lire le guide →</span></a>
+    <a href="/fr/tringle-a-rideau-sans-percer.html" class="related-card" style="display:block"><img src="/no-drill-curtain-rods-tension-rods.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Tringles à rideau sans percer</strong><br><small style="font-weight:400;color:var(--muted)">Tringles à rideau sans percer et barres télescopiques à ressort pour fenêtres, douches et placards : elles tiennent de vrais rideaux sans une seule vis, de la petite fenêtre à la grande baie.</small><span>Lire le guide →</span></a>
+    </div>
+  </div>
+  <p style="margin-top:30px"><a href="/" hreflang="en">Tous nos autres guides sont sur notre site en anglais →</a></p>
+</main>
+
+<div class="newsletter-block">
+  <h3>Nouveaux guides et bons plans par e-mail</h3>
+  <p>Pas de spam : juste un petit message quand un nouveau guide est en ligne ou qu'on repère une vraie baisse de prix.</p>
+  <form class="newsletter-form" action="https://formsubmit.co/ajax/albertzsoltszakacs1978@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New CozySmallSpace subscriber (FR)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="email" name="email" placeholder="vous@email.fr" required>
+    <button type="submit">Je m'inscris</button>
+  </form>
+  <div class="newsletter-msg"></div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; 2026 CozySmallSpace</span>
+    <span class="footer-links">
+      <a href="/affiliate-disclosure.html">Liens affiliés</a>
+      <a href="/privacy-policy.html">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+<script src="/interactive.js?v=3"></script>
+<script>
+(function(){
+  var btn = document.querySelector('.nav-dropdown-btn');
+  var menu = document.querySelector('.nav-dropdown-menu');
+  if(btn && menu){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      menu.classList.toggle('open');
+    });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      menu.classList.remove('open');
+    });
+  }
+  var mBtn = document.querySelector('.mobile-menu-btn');
+  var mNav = document.querySelector('nav.main-nav');
+  if(mBtn && mNav){
+    mBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var isOpen = mNav.classList.toggle('mobile-open');
+      mBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mBtn.innerHTML = isOpen ? '&times;' : '&#9776;';
+    });
+    mNav.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      if(mNav.classList.contains('mobile-open')){
+        mNav.classList.remove('mobile-open');
+        mBtn.setAttribute('aria-expanded', 'false');
+        mBtn.innerHTML = '&#9776;';
+      }
+    });
+  }
+})();
+</script>
+<style>.fav-btn{display:none!important}</style>
+<script>
+(function(){
+  var T={"Compare": "Comparer", "Compare →": "Comparer →", "Clear": "Effacer", "Compare picks": "Comparer les modèles", "Check price on Amazon →": "Voir le prix sur Amazon →"}, SEL="sélectionnés";
+  function fix(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null);var n;
+    while((n=w.nextNode())){var t=n.nodeValue.trim();
+      if(T[t]) n.nodeValue=n.nodeValue.replace(t,T[t]);
+      else if(/^\d+ selected$/.test(t)) n.nodeValue=t.replace('selected',SEL);}
+  }
+  function run(){ document.querySelectorAll('.compare-check-wrap,.compare-bar,.compare-modal-overlay').forEach(fix); }
+  run();
+  new MutationObserver(function(ms){ms.forEach(function(m){
+    var el=m.target.nodeType===1?m.target:m.target.parentNode;
+    if(el && el.closest && el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay')) fix(el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay'));
+    m.addedNodes && m.addedNodes.forEach(function(a){ if(a.nodeType===1 && a.matches && a.matches('.compare-modal-overlay,.compare-bar,.compare-check-wrap')) fix(a); });
+  });}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+</body>
+</html>
