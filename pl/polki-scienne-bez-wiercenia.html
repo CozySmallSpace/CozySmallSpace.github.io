@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JDT662GT5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+
+  gtag("config", "G-3JDT662GT5");
+</script>
+<!-- Affiliate link click tracking -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a.buy-btn');
+    if (!link) return;
+    var node = link.closest('.buy-row');
+    node = node ? node.previousElementSibling : link.previousElementSibling;
+    var prodTitle = '';
+    while (node) {
+      if (node.classList && node.classList.contains('prod-title')) {
+        prodTitle = node.textContent.replace(/\s+/g, ' ').trim();
+        break;
+      }
+      node = node.previousElementSibling;
+    }
+    if (typeof gtag === 'function') {
+      gtag('event', 'affiliate_click', {
+        item_name: prodTitle || document.title,
+        link_url: link.href,
+        page_path: location.pathname
+      });
+    }
+  }, true);
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Półki ścienne bez wiercenia, które naprawdę coś utrzymają – CozySmallSpace</title>
+<meta property="og:locale" content="pl_PL">
+<meta name="description" content="Półka ścienna bez wiercenia do wynajmowanego mieszkania: półki samoprzylepne i z podwójnym montażem porównane pod kątem udźwigu (w kg), mocowania i budżetu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=30">
+<link rel="canonical" href="https://cozysmallspace.org/pl/polki-scienne-bez-wiercenia.html">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/no-drill-wall-shelves.html">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/wandregale-ohne-bohren.html">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/estanterias-de-pared-sin-taladrar.html">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/etagere-murale-sans-percer.html">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/mensole-senza-forare.html">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/wandplank-zonder-boren.html">
+<link rel="alternate" hreflang="pl" href="https://cozysmallspace.org/pl/polki-scienne-bez-wiercenia.html">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/no-drill-wall-shelves.html">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/no-drill-wall-shelves.html">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/wandregale-ohne-bohren.html">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/estanterias-de-pared-sin-taladrar.html">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/etagere-murale-sans-percer.html">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/mensole-senza-forare.html">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/wandplank-zonder-boren.html">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/no-drill-wall-shelves.html">
+<style>
+  .article-body{max-width:720px;margin:0 auto;padding:36px 20px 70px;}
+  .article-body h1{font-size:30px;line-height:1.3;margin:0 0 8px;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:22px;}
+  .intro{font-size:16.5px;color:#3d372f;}
+  .disclosure-inline{
+    background:#f1ece3;border-left:3px solid var(--accent);
+    padding:10px 14px;font-size:13px;color:var(--muted);
+    margin:20px 0 32px;border-radius:4px;
+  }
+  h2.prod-title{font-size:19px;margin:36px 0 12px;padding-top:18px;border-top:1px solid var(--border);}
+  h2.prod-title:first-of-type{border-top:none;padding-top:0;}
+  .budget-tag{
+    display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;
+    letter-spacing:0.4px;padding:3px 10px;border-radius:20px;margin-bottom:10px;
+  }
+  .budget-tag.low{background:#e8f0e8;color:#3d7a4d;}
+  .budget-tag.mid{background:#eef4fb;color:#2f5f9e;}
+  .budget-tag.high{background:#fff6ea;color:#a5730f;}
+  .prod-facts{font-size:14.5px;margin:0 0 12px;}
+  .prod-facts li{margin-bottom:4px;}
+  .your-take{
+    background:#eef4fb;border:1.5px solid #7fa8d9;border-radius:10px;
+    padding:14px 18px;margin:14px 0;font-size:14px;
+  }
+  .your-take .label{font-weight:700;color:#2f5f9e;font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px;}
+  .buy-row{margin:16px 0 8px;}
+  .buy-btn{
+    display:inline-block;
+    background:linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color:#fff;text-decoration:none;
+    font-size:14.5px;font-weight:700;
+    padding:12px 28px;border-radius:10px;
+    box-shadow:0 6px 16px rgba(201,111,74,0.3);
+    transition:transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+  .buy-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(201,111,74,0.4);
+    filter:brightness(1.05);
+  }
+  .buy-btn:active{transform:translateY(0);}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Strona główna",
+      "item": "https://cozysmallspace.org/pl/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Półki ścienne bez wiercenia, które naprawdę utrzymają ciężar",
+      "item": "https://cozysmallspace.org/pl/polki-scienne-bez-wiercenia.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy te półki naprawdę trzymają się ścian w wynajmowanym mieszkaniu bez uszkodzeń?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Półki samoprzylepne są zaprojektowane tak, by schodziły z malowanej ściany bez zrywania farby, o ile postępujesz zgodnie z instrukcją (zwykle powoli ciągniesz pasek w dół, a nie do siebie). Na tapecie, tynku strukturalnym lub świeżej farbie najpierw zrób próbę w niewidocznym miejscu. Wersje rozporowe i z podwójnym montażem w ogóle nie używają kleju."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ile naprawdę utrzyma półka bez wiercenia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To bardzo zależy od mocowania: półki tylko na klej trzymają zwykle ok. 1–3,5 kg, półki z podwójnym montażem przykręcone śrubami 9 kg i więcej. Zanim je zapełnisz, zawsze sprawdź udźwig w opisie produktu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy do montażu potrzebuję narzędzi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do większości półek samoprzylepnych wystarczą ręce i poziomica. Półki z podwójnym montażem mają w zestawie elementy do przykręcenia, jeśli się na to zdecydujesz."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="disclosure-banner">
+  Zawiera linki afiliacyjne: możemy otrzymać prowizję, bez kosztów dla Ciebie. <a href="/affiliate-disclosure.html">Więcej</a>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/pl/" class="logo">CozySmallSpace</a>
+    <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="main-nav">
+      <a href="/pl/">Strona główna</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-btn" type="button">Poradniki &#9662;</button>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-col">
+            <a href="/pl/polki-scienne-bez-wiercenia.html">Półki ścienne bez wiercenia</a>
+            <a href="/pl/szafka-rtv-maly-salon.html">Szafki RTV do małego salonu</a>
+            <a href="/pl/lawka-na-buty-do-przedpokoju.html">Ławki do przedpokoju</a>
+            <a href="/pl/szafa-do-malego-pokoju.html">Kompaktowe szafy</a>
+            <a href="/pl/maly-naroznik-do-malego-salonu.html">Małe narożniki</a>
+            <a href="/pl/lozko-z-pojemnikiem-oszczedzajace-miejsce.html">Łóżka z pojemnikiem</a>
+            <a href="/pl/haczyki-samoprzylepne-bez-wiercenia.html">Haczyki samoprzylepne</a>
+            <a href="/pl/karnisz-bez-wiercenia.html">Karnisze bez wiercenia</a>
+          </div>
+        </div>
+      </div>
+      <a href="/affiliate-disclosure.html">Informacja o afiliacji</a>
+      <a href="/no-drill-wall-shelves.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article-body">
+  <h1>Półki ścienne bez wiercenia, które naprawdę utrzymają ciężar</h1>
+  <div class="meta">Przechowywanie i porządek</div>
+  <div class="article-hero-wrap"><img src="/no-drill-wall-shelves.jpg" alt="Półki ścienne bez wiercenia, które naprawdę utrzymają ciężar" class="article-hero" fetchpriority="high"><canvas class="hero-wave-sm" aria-hidden="true"></canvas></div>
+
+
+  <p class="intro">W wynajmowanym mieszkaniu zwykle nie wolno wiercić w ścianach, ale to nie znaczy, że musisz rezygnować z półek. Porównaliśmy półki samoprzylepne i rozporowe pod kątem tego, ile naprawdę utrzymają, a nie tego, jak ładnie wyglądają na zdjęciach.</p>
+
+  <div class="disclosure-inline">
+    📌 Ta strona zawiera linki afiliacyjne: możemy otrzymać prowizję, bez żadnych dodatkowych kosztów dla Ciebie.
+  </div>
+  <div class="compare-wrap">
+    <table class="compare-table">
+      <tr><th>Produkt</th><th>Półka cenowa</th><th>Idealny do</th></tr>
+      <tr><td class="compare-name">Półki na zdjęcia Command Display Ledges (2 szt.)</td><td><span class="mini-tag low">Budżetowy</span></td><td>ramek na zdjęcia, małych roślin, pocztówek, kolekcji</td></tr>
+      <tr><td class="compare-name">Małe samoprzylepne półki Wisfame (3 szt.)</td><td><span class="mini-tag mid">Średnia półka</span></td><td>drobnych dekoracji, roślin, figurek albo małego aparatu/głośnika, nie ciężkich książek</td></tr>
+      <tr><td class="compare-name">Akrylowe półki Yieach 38 cm (4 szt.)</td><td><span class="mini-tag mid">Średnia półka</span></td><td>najemców, którzy może kiedyś przeprowadzą się tam, gdzie wolno wiercić</td></tr>
+      <tr><td class="compare-name">Czarne metalowe półki wiszące Wisfame (2 szt.)</td><td><span class="mini-tag high">Premium</span></td><td>cięższych rzeczy w łazience lub kuchni, albo dla każdego, kto chce prawdziwej opcji bez wiercenia bez…</td></tr>
+    </table>
+  </div>
+
+
+  <h2 class="prod-title">1. Półki na zdjęcia Command Display Ledges (2 szt.)</h2>
+  <span class="budget-tag low">Wybór budżetowy</span>
+  <img src="/img/no-drill-wall-shelves-1.jpg" alt="Wisząca półka na ramki" class="prod-image" loading="lazy">
+  <p class="prod-image-caption">Zdjęcie pokazuje podobny styl: dokładny model i wykończenie sprawdzisz na Amazon.</p>
+  <ul class="prod-facts">
+    <li>Udźwig: do ok. 0,9 kg na półkę</li>
+    <li>Montaż: paski samoprzylepne, w pełni usuwalne bez uszkodzenia ściany</li>
+    <li>Idealny do: ramek na zdjęcia, małych roślin, pocztówek, kolekcji</li>
+  </ul>
+  <div class="your-take">
+    <span class="label">Nasza opinia</span>
+    Produkty samoprzylepne Command należą do najczęściej ocenianych w sieci, a bardzo wielu kupujących chwali je właśnie za to, że schodzą bez śladu ze ścian w wynajmowanych mieszkaniach. Jeśli nie wiesz jeszcze, jaki ciężar musisz utrzymać, to najbezpieczniejszy wybór z najmniejszym ryzykiem.
+  </div>
+  <div class="buy-row">
+    <a href="https://amzn.to/4csHQ51" target="_blank" rel="nofollow sponsored noopener" class="buy-btn">Sprawdź cenę na Amazon →</a>
+  </div>
+
+  <h2 class="prod-title">2. Małe samoprzylepne półki Wisfame (3 szt.)</h2>
+  <span class="budget-tag mid">Amazon's Choice</span>
+  <img src="/img/no-drill-wall-shelves-2.jpg" alt="Małe samoprzylepne półki ścienne" class="prod-image" loading="lazy">
+  <p class="prod-image-caption">Zdjęcie pokazuje podobny styl: dokładny model i wykończenie sprawdzisz na Amazon.</p>
+  <ul class="prod-facts">
+    <li>Udźwig: do ok. 1,4 kg na półkę przy samym kleju (do ok. 3,6 kg z dołączonymi śrubami i kołkami)</li>
+    <li>Montaż: nierdzewne aluminium, paski bez uszkodzeń w zestawie, plus możliwość przykręcenia tam, gdzie wolno</li>
+    <li>Idealny do: drobnych dekoracji, roślin, figurek albo małego aparatu/głośnika, nie ciężkich książek</li>
+  </ul>
+  <div class="your-take">
+    <span class="label">Nasza opinia</span>
+    Ma oznaczenie Amazon's Choice i ponad tysiąc opinii, czyli wyraźnie mocniejszy sygnał zaufania niż większość półek w tej cenie. A ponieważ można ją przykleić albo przykręcić, przyda się nawet po przeprowadzce do mieszkania, w którym wolno wiercić.
+  </div>
+  <div class="buy-row">
+    <a href="https://www.amazon.com/s?k=Wisfame+small+adhesive+wall+shelves&amp;tag=cozysmalls0e4-20" target="_blank" rel="nofollow sponsored noopener" class="buy-btn">Sprawdź cenę na Amazon →</a>
+  </div>
+
+  <h2 class="prod-title">3. Akrylowe półki Yieach 38 cm (4 szt.)</h2>
+  <span class="budget-tag mid">Najbardziej uniwersalny</span>
+  <img src="/img/no-drill-wall-shelves-3.jpg" alt="Wisząca półka akrylowa" class="prod-image" loading="lazy">
+  <p class="prod-image-caption">Zdjęcie pokazuje podobny styl: dokładny model i wykończenie sprawdzisz na Amazon.</p>
+  <ul class="prod-facts">
+    <li>Udźwig: do ok. 9 kg ze śrubami, ok. 1,4 kg przy samym kleju</li>
+    <li>Montaż: dwie opcje, śruby jeśli wolno, klej jeśli nie</li>
+    <li>Idealny do: najemców, którzy może kiedyś przeprowadzą się tam, gdzie wolno wiercić</li>
+  </ul>
+  <div class="your-take">
+    <span class="label">Nasza opinia</span>
+    Podwójny montaż (śruby albo klej) sprawia, że to najbardziej elastyczny wybór, jeśli spodziewasz się przeprowadzki tam, gdzie wolno wiercić: zyskujesz wtedy dużo większy udźwig bez kupowania nowych półek.
+  </div>
+  <div class="buy-row">
+    <a href="https://www.amazon.com/dp/B0DZHCHP25?tag=cozysmalls0e4-20" target="_blank" rel="nofollow sponsored noopener" class="buy-btn">Sprawdź cenę na Amazon →</a>
+  </div>
+
+  <h2 class="prod-title">4. Czarne metalowe półki wiszące Wisfame (2 szt.)</h2>
+  <span class="budget-tag high">Największy udźwig</span>
+  <img src="/img/no-drill-wall-shelves-4.jpg" alt="Czarna metalowa półka wisząca" class="prod-image" loading="lazy">
+  <p class="prod-image-caption">Zdjęcie pokazuje podobny styl: dokładny model i wykończenie sprawdzisz na Amazon.</p>
+  <ul class="prod-facts">
+    <li>Udźwig: do ok. 10 kg na półkę, zdecydowanie najwięcej na tej liście</li>
+    <li>Montaż: naprawdę podwójny, w zestawie elementy do montażu bez wiercenia i z wierceniem, do wyboru</li>
+    <li>Idealny do: cięższych rzeczy w łazience lub kuchni, albo dla każdego, kto chce prawdziwej opcji bez wiercenia bez rezygnacji z udźwigu</li>
+  </ul>
+  <div class="your-take">
+    <span class="label">Nasza opinia</span>
+    Większość półek z „podwójnym montażem” po cichu zakłada, że do prawdziwego udźwigu i tak będziesz wiercić. Ta wyróżnia się tym, że utrzyma ok. 10 kg, a mimo to ma pełnoprawny zestaw do montażu bez wiercenia, a nie tylko śruby z doklejoną na siłę taśmą.
+  </div>
+  <div class="buy-row">
+    <a href="https://amzn.to/4csKhEH" target="_blank" rel="nofollow sponsored noopener" class="buy-btn">Sprawdź cenę na Amazon →</a>
+  </div>
+
+  <h2 class="prod-title">Który wybrać?</h2>
+  <p>Jeśli potrzebujesz tylko miejsca na roślinę albo ramkę, półki Command to najprostsza i najtańsza opcja, bez żadnego ryzyka dla kaucji. Jeśli chcesz więcej opinii i trochę więcej elastyczności, małe półki Wisfame dają też możliwość przykręcenia w przyszłości. Do prawdziwego przechowywania, książek czy rzeczy kuchennych, wybierz półki Yieach, które utrzymają dużo więcej. A jeśli chcesz maksymalnego udźwigu bez wiercenia, czarne metalowe półki Wisfame są tu najmocniejsze.</p>
+
+
+  <div class="faq-section">
+    <h2>Najczęstsze pytania</h2>
+    <div class="faq-item">
+      <h3>Czy te półki naprawdę trzymają się ścian w wynajmowanym mieszkaniu bez uszkodzeń?</h3>
+      <p>Półki samoprzylepne są zaprojektowane tak, by schodziły z malowanej ściany bez zrywania farby, o ile postępujesz zgodnie z instrukcją (zwykle powoli ciągniesz pasek w dół, a nie do siebie). Na tapecie, tynku strukturalnym lub świeżej farbie najpierw zrób próbę w niewidocznym miejscu. Wersje rozporowe i z podwójnym montażem w ogóle nie używają kleju.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Ile naprawdę utrzyma półka bez wiercenia?</h3>
+      <p>To bardzo zależy od mocowania: półki tylko na klej trzymają zwykle ok. 1–3,5 kg, półki z podwójnym montażem przykręcone śrubami 9 kg i więcej. Zanim je zapełnisz, zawsze sprawdź udźwig w opisie produktu.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Czy do montażu potrzebuję narzędzi?</h3>
+      <p>Do większości półek samoprzylepnych wystarczą ręce i poziomica. Półki z podwójnym montażem mają w zestawie elementy do przykręcenia, jeśli się na to zdecydujesz.</p>
+    </div>
+  </div>
+
+  
+
+  <div class="related-section">
+    <h2>Może Cię też zainteresować</h2>
+    <div class="related-grid">
+      <a href="/pl/szafka-rtv-maly-salon.html" class="related-card">Szafki RTV do małego salonu<span>Czytaj poradnik →</span></a>
+      <a href="/pl/lawka-na-buty-do-przedpokoju.html" class="related-card">Ławki do przedpokoju<span>Czytaj poradnik →</span></a>
+      <a href="/pl/szafa-do-malego-pokoju.html" class="related-card">Kompaktowe szafy<span>Czytaj poradnik →</span></a>
+    </div>
+  </div>
+</main>
+
+<div class="newsletter-block">
+  <h3>Nowe poradniki i okazje na e-mail</h3>
+  <p>Bez spamu: tylko czasem wiadomość, gdy pojawi się nowy poradnik albo zauważymy prawdziwą obniżkę ceny.</p>
+  <form class="newsletter-form" action="https://formsubmit.co/ajax/albertzsoltszakacs1978@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New CozySmallSpace subscriber (PL)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="email" name="email" placeholder="ty@email.pl" required>
+    <button type="submit">Zapisz mnie</button>
+  </form>
+  <div class="newsletter-msg"></div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; 2026 CozySmallSpace</span>
+    <span class="footer-links">
+      <a href="/affiliate-disclosure.html">Informacja o afiliacji</a>
+      <a href="/privacy-policy.html">Prywatność</a>
+    </span>
+  </div>
+</footer>
+
+<script src="/interactive.js?v=3"></script>
+<script>
+(function(){
+  var btn = document.querySelector('.nav-dropdown-btn');
+  var menu = document.querySelector('.nav-dropdown-menu');
+  if(btn && menu){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      menu.classList.toggle('open');
+    });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      menu.classList.remove('open');
+    });
+  }
+  var mBtn = document.querySelector('.mobile-menu-btn');
+  var mNav = document.querySelector('nav.main-nav');
+  if(mBtn && mNav){
+    mBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var isOpen = mNav.classList.toggle('mobile-open');
+      mBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mBtn.innerHTML = isOpen ? '&times;' : '&#9776;';
+    });
+    mNav.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      if(mNav.classList.contains('mobile-open')){
+        mNav.classList.remove('mobile-open');
+        mBtn.setAttribute('aria-expanded', 'false');
+        mBtn.innerHTML = '&#9776;';
+      }
+    });
+  }
+})();
+</script>
+<style>.fav-btn{display:none!important}</style>
+<script>
+(function(){
+  var T={"Compare": "Porównaj", "Compare →": "Porównaj →", "Clear": "Wyczyść", "Compare picks": "Porównaj modele", "Check price on Amazon →": "Sprawdź cenę na Amazon →"}, SEL="wybrane";
+  function fix(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null);var n;
+    while((n=w.nextNode())){var t=n.nodeValue.trim();
+      if(T[t]) n.nodeValue=n.nodeValue.replace(t,T[t]);
+      else if(/^\d+ selected$/.test(t)) n.nodeValue=t.replace('selected',SEL);}
+  }
+  function run(){ document.querySelectorAll('.compare-check-wrap,.compare-bar,.compare-modal-overlay').forEach(fix); }
+  run();
+  new MutationObserver(function(ms){ms.forEach(function(m){
+    var el=m.target.nodeType===1?m.target:m.target.parentNode;
+    if(el && el.closest && el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay')) fix(el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay'));
+    m.addedNodes && m.addedNodes.forEach(function(a){ if(a.nodeType===1 && a.matches && a.matches('.compare-modal-overlay,.compare-bar,.compare-check-wrap')) fix(a); });
+  });}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+</body>
+</html>

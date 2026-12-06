@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JDT662GT5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+
+  gtag("config", "G-3JDT662GT5");
+</script>
+<!-- Affiliate link click tracking -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a.buy-btn');
+    if (!link) return;
+    var node = link.closest('.buy-row');
+    node = node ? node.previousElementSibling : link.previousElementSibling;
+    var prodTitle = '';
+    while (node) {
+      if (node.classList && node.classList.contains('prod-title')) {
+        prodTitle = node.textContent.replace(/\s+/g, ' ').trim();
+        break;
+      }
+      node = node.previousElementSibling;
+    }
+    if (typeof gtag === 'function') {
+      gtag('event', 'affiliate_click', {
+        item_name: prodTitle || document.title,
+        link_url: link.href,
+        page_path: location.pathname
+      });
+    }
+  }, true);
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urządzanie małego mieszkania: poradniki o przechowywaniu i meblach bez wiercenia – CozySmallSpace</title>
+<meta property="og:locale" content="pl_PL">
+<meta name="description" content="Poradniki dla małych i wynajmowanych mieszkań: półki bez wiercenia, szafki RTV, łóżka z pojemnikiem, małe narożniki i więcej, porównane pod kątem tego, co naprawdę liczy się na co dzień.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=30">
+<link rel="canonical" href="https://cozysmallspace.org/pl/">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/">
+<link rel="alternate" hreflang="pl" href="https://cozysmallspace.org/pl/">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/">
+<style>
+  .article-body{max-width:720px;margin:0 auto;padding:36px 20px 70px;}
+  .article-body h1{font-size:30px;line-height:1.3;margin:0 0 8px;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:22px;}
+  .intro{font-size:16.5px;color:#3d372f;}
+  .disclosure-inline{
+    background:#f1ece3;border-left:3px solid var(--accent);
+    padding:10px 14px;font-size:13px;color:var(--muted);
+    margin:20px 0 32px;border-radius:4px;
+  }
+  h2.prod-title{font-size:19px;margin:36px 0 12px;padding-top:18px;border-top:1px solid var(--border);}
+  h2.prod-title:first-of-type{border-top:none;padding-top:0;}
+  .budget-tag{
+    display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;
+    letter-spacing:0.4px;padding:3px 10px;border-radius:20px;margin-bottom:10px;
+  }
+  .budget-tag.low{background:#e8f0e8;color:#3d7a4d;}
+  .budget-tag.mid{background:#eef4fb;color:#2f5f9e;}
+  .budget-tag.high{background:#fff6ea;color:#a5730f;}
+  .prod-facts{font-size:14.5px;margin:0 0 12px;}
+  .prod-facts li{margin-bottom:4px;}
+  .your-take{
+    background:#eef4fb;border:1.5px solid #7fa8d9;border-radius:10px;
+    padding:14px 18px;margin:14px 0;font-size:14px;
+  }
+  .your-take .label{font-weight:700;color:#2f5f9e;font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px;}
+  .buy-row{margin:16px 0 8px;}
+  .buy-btn{
+    display:inline-block;
+    background:linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color:#fff;text-decoration:none;
+    font-size:14.5px;font-weight:700;
+    padding:12px 28px;border-radius:10px;
+    box-shadow:0 6px 16px rgba(201,111,74,0.3);
+    transition:transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+  .buy-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(201,111,74,0.4);
+    filter:brightness(1.05);
+  }
+  .buy-btn:active{transform:translateY(0);}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CozySmallSpace",
+  "url": "https://cozysmallspace.org/pl/",
+  "inLanguage": "pl"
+}
+</script>
+</head>
+<body>
+
+<div class="disclosure-banner">
+  Zawiera linki afiliacyjne: możemy otrzymać prowizję, bez kosztów dla Ciebie. <a href="/affiliate-disclosure.html">Więcej</a>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/pl/" class="logo">CozySmallSpace</a>
+    <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="main-nav">
+      <a href="/pl/">Strona główna</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-btn" type="button">Poradniki &#9662;</button>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dropdown-col">
+            <a href="/pl/polki-scienne-bez-wiercenia.html">Półki ścienne bez wiercenia</a>
+            <a href="/pl/szafka-rtv-maly-salon.html">Szafki RTV do małego salonu</a>
+            <a href="/pl/lawka-na-buty-do-przedpokoju.html">Ławki do przedpokoju</a>
+            <a href="/pl/szafa-do-malego-pokoju.html">Kompaktowe szafy</a>
+            <a href="/pl/maly-naroznik-do-malego-salonu.html">Małe narożniki</a>
+            <a href="/pl/lozko-z-pojemnikiem-oszczedzajace-miejsce.html">Łóżka z pojemnikiem</a>
+            <a href="/pl/haczyki-samoprzylepne-bez-wiercenia.html">Haczyki samoprzylepne</a>
+            <a href="/pl/karnisz-bez-wiercenia.html">Karnisze bez wiercenia</a>
+          </div>
+        </div>
+      </div>
+      <a href="/affiliate-disclosure.html">Informacja o afiliacji</a>
+      <a href="/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article-body">
+  <h1>Jak sprytnie urządzić małe mieszkanie</h1>
+  <div class="meta">Uczciwe porady zakupowe dla małych wnętrz i mieszkań na wynajem</div>
+  <p class="intro">CozySmallSpace pomaga zamienić kilka metrów kwadratowych w przytulny dom, bez dziur w ścianach i bez mebli, które przytłaczają pokój. W każdym poradniku porównujemy kilka produktów pod kątem udźwigu, wymiarów i codziennej wygody, i szczerze mówimy, który pasuje do jakiej sytuacji.</p>
+  <div class="disclosure-inline">Uwaga: linki do produktów prowadzą do Amazon. Jeśli klikasz z Polski, w miarę możliwości zostaniesz automatycznie przekierowany do Amazon.pl. Dostępność i ceny mogą się różnić w zależności od kraju.</div>
+  <div class="related-section">
+    <h2>Nasze poradniki po polsku</h2>
+    <div class="related-grid">
+    <a href="/pl/polki-scienne-bez-wiercenia.html" class="related-card" style="display:block"><img src="/no-drill-wall-shelves.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Półki ścienne bez wiercenia</strong><br><small style="font-weight:400;color:var(--muted)">Półka ścienna bez wiercenia do wynajmowanego mieszkania: półki samoprzylepne i z podwójnym montażem porównane pod kątem udźwigu (w kg), mocowania i budżetu.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/szafka-rtv-maly-salon.html" class="related-card" style="display:block"><img src="/tv-stands-media-consoles.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Szafki RTV do małego salonu</strong><br><small style="font-weight:400;color:var(--muted)">Odpowiednia szafka RTV do małego salonu: kompaktowe szafki, narożne szafki pod telewizor i wiszące szafki RTV, które pomieszczą telewizor i sporo rzeczy, nie przytłaczając pokoju.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/lawka-na-buty-do-przedpokoju.html" class="related-card" style="display:block"><img src="/entryway-storage-benches.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Ławki do przedpokoju</strong><br><small style="font-weight:400;color:var(--muted)">Ławki na buty, wieszaki z siedziskiem i pufy ze schowkiem, które zamieniają mały przedpokój w prawdziwe miejsce na buty, kurtki i codzienne drobiazgi.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/szafa-do-malego-pokoju.html" class="related-card" style="display:block"><img src="/compact-wardrobes-closet-systems.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Kompaktowe szafy</strong><br><small style="font-weight:400;color:var(--muted)">Odpowiednia szafa do małej sypialni: wieszaki na ubrania z pokrowcem, drewniane szafy i systemy garderobiane, które dają prawdziwe miejsce do wieszania i przechowywania bez garderoby.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/maly-naroznik-do-malego-salonu.html" class="related-card" style="display:block"><img src="/compact-sectional-sofas-small-living-rooms.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Małe narożniki</strong><br><small style="font-weight:400;color:var(--muted)">Małe narożniki w kształcie L i sofy modułowe do małych salonów, od odwracalnego szezlongu po narożnik z funkcją spania: prawdziwy kącik wypoczynkowy bez przytłaczania wnętrza.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/lozko-z-pojemnikiem-oszczedzajace-miejsce.html" class="related-card" style="display:block"><img src="/space-saving-beds-with-storage.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Łóżka z pojemnikiem</strong><br><small style="font-weight:400;color:var(--muted)">Łóżko z pojemnikiem do małej sypialni: łóżka z szufladami, zagłówki z półką i wielofunkcyjne leżanki, które wykorzystują przestrzeń pod łóżkiem.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/haczyki-samoprzylepne-bez-wiercenia.html" class="related-card" style="display:block"><img src="/command-hooks-adhesive-wall-organizers.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Haczyki samoprzylepne</strong><br><small style="font-weight:400;color:var(--muted)">Haczyki samoprzylepne i organizery ścienne bez wiercenia, wystarczająco mocne na kurtki, torby i przybory kuchenne: bez dziur po gwoździach, bez śladów i bez ryzyka dla kaucji.</small><span>Czytaj poradnik →</span></a>
+    <a href="/pl/karnisz-bez-wiercenia.html" class="related-card" style="display:block"><img src="/no-drill-curtain-rods-tension-rods.jpg" alt="" loading="lazy" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:10px"><strong>Karnisze bez wiercenia</strong><br><small style="font-weight:400;color:var(--muted)">Karnisze bez wiercenia i rozporowe drążki sprężynowe do okien, pryszniców i szaf: utrzymają prawdziwe zasłony bez ani jednej śruby, od małego okna po szerokie okno w salonie.</small><span>Czytaj poradnik →</span></a>
+    </div>
+  </div>
+  <p style="margin-top:30px"><a href="/" hreflang="en">Wszystkie pozostałe poradniki znajdziesz na naszej stronie po angielsku →</a></p>
+</main>
+
+<div class="newsletter-block">
+  <h3>Nowe poradniki i okazje na e-mail</h3>
+  <p>Bez spamu: tylko czasem wiadomość, gdy pojawi się nowy poradnik albo zauważymy prawdziwą obniżkę ceny.</p>
+  <form class="newsletter-form" action="https://formsubmit.co/ajax/albertzsoltszakacs1978@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New CozySmallSpace subscriber (PL)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="email" name="email" placeholder="ty@email.pl" required>
+    <button type="submit">Zapisz mnie</button>
+  </form>
+  <div class="newsletter-msg"></div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; 2026 CozySmallSpace</span>
+    <span class="footer-links">
+      <a href="/affiliate-disclosure.html">Informacja o afiliacji</a>
+      <a href="/privacy-policy.html">Prywatność</a>
+    </span>
+  </div>
+</footer>
+
+<script src="/interactive.js?v=3"></script>
+<script>
+(function(){
+  var btn = document.querySelector('.nav-dropdown-btn');
+  var menu = document.querySelector('.nav-dropdown-menu');
+  if(btn && menu){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      menu.classList.toggle('open');
+    });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      menu.classList.remove('open');
+    });
+  }
+  var mBtn = document.querySelector('.mobile-menu-btn');
+  var mNav = document.querySelector('nav.main-nav');
+  if(mBtn && mNav){
+    mBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var isOpen = mNav.classList.toggle('mobile-open');
+      mBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mBtn.innerHTML = isOpen ? '&times;' : '&#9776;';
+    });
+    mNav.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      if(mNav.classList.contains('mobile-open')){
+        mNav.classList.remove('mobile-open');
+        mBtn.setAttribute('aria-expanded', 'false');
+        mBtn.innerHTML = '&#9776;';
+      }
+    });
+  }
+})();
+</script>
+<style>.fav-btn{display:none!important}</style>
+<script>
+(function(){
+  var T={"Compare": "Porównaj", "Compare →": "Porównaj →", "Clear": "Wyczyść", "Compare picks": "Porównaj modele", "Check price on Amazon →": "Sprawdź cenę na Amazon →"}, SEL="wybrane";
+  function fix(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null);var n;
+    while((n=w.nextNode())){var t=n.nodeValue.trim();
+      if(T[t]) n.nodeValue=n.nodeValue.replace(t,T[t]);
+      else if(/^\d+ selected$/.test(t)) n.nodeValue=t.replace('selected',SEL);}
+  }
+  function run(){ document.querySelectorAll('.compare-check-wrap,.compare-bar,.compare-modal-overlay').forEach(fix); }
+  run();
+  new MutationObserver(function(ms){ms.forEach(function(m){
+    var el=m.target.nodeType===1?m.target:m.target.parentNode;
+    if(el && el.closest && el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay')) fix(el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay'));
+    m.addedNodes && m.addedNodes.forEach(function(a){ if(a.nodeType===1 && a.matches && a.matches('.compare-modal-overlay,.compare-bar,.compare-check-wrap')) fix(a); });
+  });}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+</body>
+</html>
