@@ -88,6 +88,28 @@
   ]
 }
 </script>
+<style id="lang-switch-css">
+.header-inner nav.main-nav{margin-left:auto;}
+.lang-switch{position:relative;margin-left:20px;order:3;}
+.lang-switch summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border:1px solid var(--border,#e5ddd3);border-radius:999px;font-size:13.5px;font-weight:600;line-height:1;color:var(--ink,#2b2622);background:#fff;user-select:none;white-space:nowrap;}
+.lang-switch summary::-webkit-details-marker{display:none;}
+.lang-switch summary:hover,.lang-switch[open] summary{border-color:var(--accent,#b5651d);color:var(--accent,#b5651d);}
+.lang-switch-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:1000;background:#fff;border:1px solid var(--border,#e5ddd3);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:6px;min-width:170px;display:flex;flex-direction:column;}
+.lang-switch-menu a{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:14.5px;color:var(--ink,#2b2622);}
+.lang-switch-menu a span{color:#9a8f85;font-size:12px;font-weight:600;}
+.lang-switch-menu a:hover{background:var(--bg,#faf6f1);color:var(--accent-dark,#8a4a12);}
+.lang-switch-menu a[aria-current]{font-weight:700;background:var(--bg,#faf6f1);}
+@media (min-width:641px) and (max-width:1180px){
+  .lang-switch{order:2;margin-left:auto;}
+  .header-inner nav.main-nav{order:3;margin-left:-22px;width:100%;}
+}
+@media (max-width:640px){
+  .header-inner nav.main-nav{order:4;margin-left:-16px;}
+  .lang-switch{order:2;margin-left:auto;margin-right:10px;}
+  .mobile-menu-btn{order:3;}
+  .lang-switch summary{padding:9px 12px;font-size:14px;}
+}
+</style>
 </head>
 <body>
 
@@ -98,6 +120,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo">CozySmallSpace</a>
+    <details class="lang-switch"><summary aria-label="Language">&#127760; EN &#9662;</summary><div class="lang-switch-menu"><a href="/" hreflang="en" lang="en" aria-current="true">English<span>EN</span></a><a href="/de/" hreflang="de" lang="de">Deutsch<span>DE</span></a><a href="/fr/" hreflang="fr" lang="fr">Français<span>FR</span></a><a href="/es/" hreflang="es" lang="es">Español<span>ES</span></a><a href="/it/" hreflang="it" lang="it">Italiano<span>IT</span></a><a href="/nl/" hreflang="nl" lang="nl">Nederlands<span>NL</span></a><a href="/pl/" hreflang="pl" lang="pl">Polski<span>PL</span></a><a href="/sv/" hreflang="sv" lang="sv">Svenska<span>SV</span></a></div></details>
     <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <nav class="main-nav">
       <a href="index.html">Home</a>
@@ -778,5 +801,6 @@
   io.observe(el);
 })();
 </script>
+<script id="lang-switch-js">document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switch[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});</script>
 </body>
 </html>
