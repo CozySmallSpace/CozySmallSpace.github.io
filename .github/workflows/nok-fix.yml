@@ -1,0 +1,25 @@
+name: NOK fix (produs Amazon stricat)
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: nok-fix
+  cancel-in-progress: false
+jobs:
+  fix:
+    if: startsWith(github.event.issue.title, 'NOK')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Replace broken product link
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOK_ALLOWED: CozySmallSpace,glowroutine
+          SITE_TAG: cozysmalls0e4-20
+        run: python .github/scripts/nok_fix.py
