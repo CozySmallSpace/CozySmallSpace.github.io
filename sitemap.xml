@@ -253,17 +253,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/de/sitzbank-mit-stauraum-flur.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cozysmallspace.org/fr/meuble-tv-petit-salon.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cozysmallspace.org/de/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -273,7 +263,32 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/de/gardinenstange-ohne-bohren.html</loc>
+    <loc>https://cozysmallspace.org/fr/banc-de-rangement-entree.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/wandregale-ohne-bohren.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/de/kleines-ecksofa-kleines-wohnzimmer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/armario-ropero-habitacion-pequena.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/barra-cortina-sin-taladrar.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -349,6 +364,31 @@
   </url>
   <url>
     <loc>https://cozysmallspace.org/fr/crochets-adhesifs-sans-percer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/mobile-tv-soggiorno-piccolo.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/armadio-guardaroba-camera-piccola.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/letto-contenitore-salvaspazio.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/bastone-tenda-senza-forare.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -529,6 +569,51 @@
   </url>
   <url>
     <loc>https://cozysmallspace.org/it/bastone-tenda-senza-forare.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/wandplank-zonder-boren.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/tv-meubel-kleine-woonkamer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/halbankje-met-opbergruimte.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/kledingkast-kleine-slaapkamer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/kleine-hoekbank-kleine-woonkamer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/bed-met-opbergruimte-ruimtebesparend.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/plakhaakjes-zonder-boren.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/gordijnroede-zonder-boren.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
