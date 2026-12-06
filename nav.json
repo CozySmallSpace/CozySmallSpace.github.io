@@ -1,0 +1,749 @@
+{
+ "_readme": "Single source for the site header menu. Add a guide: put its EN slug in a group's \"items\" and its labels in \"items\" below (en required; other languages optional — falls back to English with an EN mark). Translated URLs are found automatically from each translated page's hreflang=\"en\" link. Then run: python3 tools/build_header.py (or just push: the \"Build header\" GitHub Action runs it).",
+ "languages": [
+  "en",
+  "de",
+  "fr",
+  "es",
+  "it",
+  "nl",
+  "pl",
+  "sv"
+ ],
+ "ui": {
+  "rooms": {
+   "en": "Shop by room",
+   "de": "Nach Raum",
+   "fr": "Par pièce",
+   "es": "Por estancia",
+   "it": "Per stanza",
+   "nl": "Per kamer",
+   "pl": "Pomieszczenia",
+   "sv": "Efter rum"
+  },
+  "gifts": {
+   "en": "Gift Guides",
+   "de": "Geschenkideen",
+   "fr": "Idées cadeaux",
+   "es": "Ideas de regalo",
+   "it": "Idee regalo",
+   "nl": "Cadeau-ideeën",
+   "pl": "Prezenty",
+   "sv": "Presenttips"
+  },
+  "planner": {
+   "en": "Space Planner",
+   "de": "Planer",
+   "fr": "Planificateur",
+   "es": "Planificador",
+   "it": "Pianificatore",
+   "nl": "Ruimteplanner",
+   "pl": "Planer wnętrz",
+   "sv": "Rumsplanerare"
+  },
+  "tips": {
+   "en": "Tips & Guides",
+   "de": "Tipps & Ratgeber",
+   "fr": "Conseils & guides",
+   "es": "Consejos y guías",
+   "it": "Consigli & guide",
+   "nl": "Tips & gidsen",
+   "pl": "Porady",
+   "sv": "Tips & guider"
+  },
+  "saved": {
+   "en": "Saved",
+   "de": "Gemerkt",
+   "fr": "Favoris",
+   "es": "Guardados",
+   "it": "Salvati",
+   "nl": "Bewaard",
+   "pl": "Zapisane",
+   "sv": "Sparade"
+  },
+  "search": {
+   "en": "Search guides…",
+   "de": "Ratgeber suchen…",
+   "fr": "Rechercher un guide…",
+   "es": "Buscar guías…",
+   "it": "Cerca una guida…",
+   "nl": "Gidsen zoeken…",
+   "pl": "Szukaj poradnika…",
+   "sv": "Sök guider…"
+  },
+  "none": {
+   "en": "No guide found — try another word.",
+   "de": "Kein Ratgeber gefunden – anderes Wort probieren.",
+   "fr": "Aucun guide trouvé — essayez un autre mot.",
+   "es": "No hay guías — prueba otra palabra.",
+   "it": "Nessuna guida trovata — prova un’altra parola.",
+   "nl": "Geen gids gevonden — probeer een ander woord.",
+   "pl": "Brak wyników — spróbuj innego słowa.",
+   "sv": "Ingen guide hittades — prova ett annat ord."
+  },
+  "all": {
+   "en": "See all guides",
+   "de": "Alle Ratgeber",
+   "fr": "Tous les guides",
+   "es": "Ver todas las guías",
+   "it": "Tutte le guide",
+   "nl": "Alle gidsen",
+   "pl": "Wszystkie poradniki",
+   "sv": "Alla guider"
+  },
+  "menu": {
+   "en": "Menu",
+   "de": "Menü",
+   "fr": "Menu",
+   "es": "Menú",
+   "it": "Menu",
+   "nl": "Menu",
+   "pl": "Menu",
+   "sv": "Meny"
+  },
+  "close": {
+   "en": "Close",
+   "de": "Schließen",
+   "fr": "Fermer",
+   "es": "Cerrar",
+   "it": "Chiudi",
+   "nl": "Sluiten",
+   "pl": "Zamknij",
+   "sv": "Stäng"
+  },
+  "promo_t": {
+   "en": "Not sure what fits?",
+   "de": "Unsicher, was passt?",
+   "fr": "Vous hésitez ?",
+   "es": "¿No sabes qué encaja?",
+   "it": "Non sai cosa scegliere?",
+   "nl": "Twijfel je wat past?",
+   "pl": "Nie wiesz, co pasuje?",
+   "sv": "Osäker på vad som passar?"
+  },
+  "promo_d": {
+   "en": "Answer 4 quick questions and get your exact shopping list.",
+   "de": "4 kurze Fragen beantworten und deine Einkaufsliste erhalten.",
+   "fr": "Répondez à 4 questions et obtenez votre liste d’achats.",
+   "es": "Responde 4 preguntas y obtén tu lista de compras.",
+   "it": "Rispondi a 4 domande e ottieni la tua lista della spesa.",
+   "nl": "Beantwoord 4 vragen en krijg je boodschappenlijst.",
+   "pl": "Odpowiedz na 4 pytania i otrzymaj listę zakupów.",
+   "sv": "Svara på 4 frågor och få din inköpslista."
+  },
+  "promo_cta": {
+   "en": "Try the Space Planner →",
+   "de": "Zum Planer →",
+   "fr": "Essayer le planificateur →",
+   "es": "Probar el planificador →",
+   "it": "Prova il pianificatore →",
+   "nl": "Probeer de planner →",
+   "pl": "Wypróbuj planer →",
+   "sv": "Testa planeraren →"
+  },
+  "home": {
+   "en": "Home",
+   "de": "Startseite",
+   "fr": "Accueil",
+   "es": "Inicio",
+   "it": "Home",
+   "nl": "Home",
+   "pl": "Strona główna",
+   "sv": "Start"
+  }
+ },
+ "groups": [
+  {
+   "id": "living",
+   "icon": "sofa",
+   "thumb": "compact-sectional-sofas-small-living-rooms",
+   "label": {
+    "en": "Living Room",
+    "de": "Wohnzimmer",
+    "fr": "Salon",
+    "es": "Salón",
+    "it": "Soggiorno",
+    "nl": "Woonkamer",
+    "pl": "Salon",
+    "sv": "Vardagsrum"
+   },
+   "items": [
+    "compact-sectional-sofas-small-living-rooms",
+    "modular-convertible-sofas-small-living-rooms",
+    "tv-stands-media-consoles",
+    "electric-fireplace-tv-stands",
+    "washable-rugs-small-living-rooms"
+   ]
+  },
+  {
+   "id": "bedroom",
+   "icon": "bed",
+   "thumb": "space-saving-beds-with-storage",
+   "label": {
+    "en": "Bedroom",
+    "de": "Schlafzimmer",
+    "fr": "Chambre",
+    "es": "Dormitorio",
+    "it": "Camera da letto",
+    "nl": "Slaapkamer",
+    "pl": "Sypialnia",
+    "sv": "Sovrum"
+   },
+   "items": [
+    "space-saving-beds-with-storage",
+    "murphy-wall-beds-small-bedrooms",
+    "guest-beds-small-apartments",
+    "bedroom-furniture-sets-small-apartments",
+    "compact-wardrobes-closet-systems",
+    "small-bedroom-storage-ideas"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "icon": "kitchen",
+   "thumb": "kitchen-storage-small-apartments",
+   "label": {
+    "en": "Kitchen & Dining",
+    "de": "Küche & Essen",
+    "fr": "Cuisine & repas",
+    "es": "Cocina y comedor",
+    "it": "Cucina e pranzo",
+    "nl": "Keuken & eten",
+    "pl": "Kuchnia i jadalnia",
+    "sv": "Kök & matplats"
+   },
+   "items": [
+    "kitchen-storage-small-apartments",
+    "compact-kitchen-appliances-small-apartments",
+    "pantry-food-storage-small-apartments",
+    "under-sink-storage-organizers",
+    "space-saving-dining-sets"
+   ]
+  },
+  {
+   "id": "bath",
+   "icon": "bath",
+   "thumb": "small-bathroom-storage-ideas",
+   "label": {
+    "en": "Bathroom & Laundry",
+    "de": "Bad & Wäsche",
+    "fr": "Salle de bain & linge",
+    "es": "Baño y lavandería",
+    "it": "Bagno e lavanderia",
+    "nl": "Badkamer & was",
+    "pl": "Łazienka i pranie",
+    "sv": "Badrum & tvätt"
+   },
+   "items": [
+    "small-bathroom-storage-ideas",
+    "laundry-solutions-small-apartments"
+   ]
+  },
+  {
+   "id": "air",
+   "icon": "air",
+   "thumb": "cleaning-tidying-small-apartments",
+   "label": {
+    "en": "Cleaning, Air & Comfort",
+    "de": "Putzen, Luft & Komfort",
+    "fr": "Ménage, air & confort",
+    "es": "Limpieza, aire y confort",
+    "it": "Pulizia, aria e comfort",
+    "nl": "Schoonmaak, lucht & comfort",
+    "pl": "Sprzątanie, powietrze i komfort",
+    "sv": "Städ, luft & komfort"
+   },
+   "items": [
+    "robot-vacuums-small-apartments",
+    "cordless-stick-vacuums-small-apartments",
+    "cleaning-tidying-small-apartments",
+    "air-purifiers-small-apartments",
+    "dehumidifiers-small-apartments",
+    "space-heaters-small-rooms"
+   ]
+  },
+  {
+   "id": "studio",
+   "icon": "desk",
+   "thumb": "multifunctional-furniture-studio",
+   "label": {
+    "en": "Studio & Home Office",
+    "de": "Studio & Homeoffice",
+    "fr": "Studio & bureau",
+    "es": "Estudio y oficina",
+    "it": "Monolocale e ufficio",
+    "nl": "Studio & thuiskantoor",
+    "pl": "Kawalerka i biuro",
+    "sv": "Etta & hemmakontor"
+   },
+   "items": [
+    "multifunctional-furniture-studio",
+    "small-space-home-office-desks",
+    "room-dividers-studio-apartments",
+    "dorm-room-storage-organization-ideas",
+    "smart-home-compact-tech-apartments"
+   ]
+  },
+  {
+   "id": "entry",
+   "icon": "door",
+   "thumb": "entryway-storage-benches",
+   "label": {
+    "en": "Entryway & Balcony",
+    "de": "Flur & Balkon",
+    "fr": "Entrée & balcon",
+    "es": "Entrada y balcón",
+    "it": "Ingresso e balcone",
+    "nl": "Hal & balkon",
+    "pl": "Przedpokój i balkon",
+    "sv": "Hall & balkong"
+   },
+   "items": [
+    "entryway-storage-benches",
+    "balcony-small-patio-furniture"
+   ]
+  },
+  {
+   "id": "renter",
+   "icon": "shield",
+   "thumb": "no-drill-wall-shelves",
+   "label": {
+    "en": "No-Drill & Renter-Friendly",
+    "de": "Ohne Bohren",
+    "fr": "Sans perçage",
+    "es": "Sin taladrar",
+    "it": "Senza forare",
+    "nl": "Zonder boren",
+    "pl": "Bez wiercenia",
+    "sv": "Utan borrning"
+   },
+   "items": [
+    "no-drill-wall-shelves",
+    "command-hooks-adhesive-wall-organizers",
+    "no-drill-curtain-rods-tension-rods",
+    "wall-decor-removable-art-renters"
+   ]
+  },
+  {
+   "id": "decor",
+   "icon": "plant",
+   "thumb": "indoor-plants-planters-small-apartments",
+   "label": {
+    "en": "Decor, Light & Plants",
+    "de": "Deko, Licht & Pflanzen",
+    "fr": "Déco, lumière & plantes",
+    "es": "Decoración, luz y plantas",
+    "it": "Decorazione, luce e piante",
+    "nl": "Decor, licht & planten",
+    "pl": "Dekoracje, światło i rośliny",
+    "sv": "Inredning, ljus & växter"
+   },
+   "items": [
+    "mirrors-for-small-rooms",
+    "no-wiring-lighting-ideas",
+    "indoor-plants-planters-small-apartments"
+   ]
+  },
+  {
+   "id": "lifestyle",
+   "icon": "paw",
+   "thumb": "small-space-home-office-desks",
+   "label": {
+    "en": "Fitness & Pets",
+    "de": "Fitness & Haustiere",
+    "fr": "Sport & animaux",
+    "es": "Ejercicio y mascotas",
+    "it": "Fitness e animali",
+    "nl": "Fitness & huisdieren",
+    "pl": "Fitness i zwierzęta",
+    "sv": "Träning & husdjur"
+   },
+   "items": [
+    "home-gym-small-apartments",
+    "pet-furniture-small-apartments"
+   ]
+  },
+  {
+   "id": "gifts",
+   "icon": "gift",
+   "thumb": "gifts-for-renters-small-apartments",
+   "label": {
+    "en": "Gift Guides",
+    "de": "Geschenkideen",
+    "fr": "Idées cadeaux",
+    "es": "Ideas de regalo",
+    "it": "Idee regalo",
+    "nl": "Cadeau-ideeën",
+    "pl": "Prezenty",
+    "sv": "Presenttips"
+   },
+   "items": [
+    "gifts-for-renters-small-apartments",
+    "housewarming-gifts-small-apartments",
+    "valentines-day-gifts-cozy-home"
+   ]
+  }
+ ],
+ "items": {
+  "compact-sectional-sofas-small-living-rooms": {
+   "en": "Compact Sectional Sofas",
+   "de": "Kleine Ecksofas",
+   "fr": "Petits canapés d'angle",
+   "es": "Sofás rinconeros compactos",
+   "it": "Divani angolari compatti",
+   "nl": "Compacte hoekbanken",
+   "pl": "Kompaktowe narożniki",
+   "sv": "Kompakta hörnsoffor"
+  },
+  "modular-convertible-sofas-small-living-rooms": {
+   "en": "Modular & Convertible Sofas",
+   "de": "Modulare Sofas & Schlafsofas",
+   "fr": "Canapés modulables & convertibles",
+   "es": "Sofás modulares y convertibles",
+   "it": "Divani modulari & trasformabili",
+   "nl": "Modulaire banken & slaapbanken",
+   "pl": "Sofy modułowe i rozkładane",
+   "sv": "Modulsoffor & bäddsoffor"
+  },
+  "tv-stands-media-consoles": {
+   "en": "TV Stands & Media Consoles",
+   "de": "TV-Boards & Lowboards",
+   "fr": "Meubles TV & consoles multimédia",
+   "es": "Muebles de TV y consolas multimedia",
+   "it": "Mobili TV & porta TV",
+   "nl": "Tv-meubels & mediakasten",
+   "pl": "Szafki RTV i konsole multimedialne",
+   "sv": "Tv-bänkar & mediamöbler"
+  },
+  "electric-fireplace-tv-stands": {
+   "en": "Electric Fireplace TV Stands",
+   "de": "TV-Möbel mit Elektrokamin",
+   "fr": "Meubles TV avec cheminée électrique",
+   "es": "Muebles de TV con chimenea eléctrica",
+   "it": "Mobili TV con camino elettrico",
+   "nl": "Tv-meubels met elektrische haard",
+   "pl": "Szafki RTV z kominkiem elektrycznym",
+   "sv": "Tv-bänkar med elektrisk eldstad"
+  },
+  "space-saving-beds-with-storage": {
+   "en": "Space-Saving Beds with Storage",
+   "de": "Platzsparende Betten mit Stauraum",
+   "fr": "Lits gain de place avec rangement",
+   "es": "Camas con almacenaje que ahorran espacio",
+   "it": "Letti salvaspazio con contenitore",
+   "nl": "Ruimtebesparende bedden met opbergruimte",
+   "pl": "Łóżka z pojemnikiem oszczędzające miejsce",
+   "sv": "Platssmarta sängar med förvaring"
+  },
+  "murphy-wall-beds-small-bedrooms": {
+   "en": "Murphy Beds & Wall Beds",
+   "de": "Schrankbetten & Wandbetten",
+   "fr": "Lits escamotables",
+   "es": "Camas abatibles",
+   "it": "Letti a scomparsa",
+   "nl": "Opklapbedden & muurbedden",
+   "pl": "Łóżka chowane w szafie",
+   "sv": "Väggsängar & bäddskåp"
+  },
+  "bedroom-furniture-sets-small-apartments": {
+   "en": "Bedroom Furniture Sets",
+   "de": "Schlafzimmer-Sets",
+   "fr": "Ensembles de chambre",
+   "es": "Conjuntos de dormitorio",
+   "it": "Set camera da letto",
+   "nl": "Slaapkamersets",
+   "pl": "Zestawy mebli do sypialni",
+   "sv": "Sovrumsset"
+  },
+  "compact-wardrobes-closet-systems": {
+   "en": "Compact Wardrobes & Closet Systems",
+   "de": "Kompakte Kleiderschränke & Schranksysteme",
+   "fr": "Armoires compactes & dressings",
+   "es": "Armarios compactos y vestidores",
+   "it": "Armadi compatti & cabine armadio",
+   "nl": "Compacte kledingkasten & kastsystemen",
+   "pl": "Kompaktowe szafy i systemy garderobiane",
+   "sv": "Kompakta garderober & förvaringssystem"
+  },
+  "small-bedroom-storage-ideas": {
+   "en": "Small Bedroom Storage Ideas",
+   "de": "Stauraum-Ideen fürs kleine Schlafzimmer",
+   "fr": "Rangement pour petite chambre",
+   "es": "Almacenaje para dormitorios pequeños",
+   "it": "Contenitori per camere piccole",
+   "nl": "Opbergen in een kleine slaapkamer",
+   "pl": "Przechowywanie w małej sypialni",
+   "sv": "Förvaring i litet sovrum"
+  },
+  "kitchen-storage-small-apartments": {
+   "en": "Space-Saving Kitchen Storage",
+   "de": "Platzsparende Küchenaufbewahrung",
+   "fr": "Rangement de cuisine gain de place",
+   "es": "Almacenaje de cocina que ahorra espacio",
+   "it": "Contenitori salvaspazio per la cucina",
+   "nl": "Ruimtebesparend opbergen in de keuken",
+   "pl": "Kuchenne przechowywanie oszczędzające miejsce",
+   "sv": "Platssmart köksförvaring"
+  },
+  "pantry-food-storage-small-apartments": {
+   "en": "Pantry & Food Storage Organizers",
+   "de": "Organizer für Vorräte & Lebensmittel",
+   "fr": "Organiseurs pour garde-manger",
+   "es": "Organizadores para la despensa",
+   "it": "Organizer per la dispensa",
+   "nl": "Organizers voor de voorraadkast",
+   "pl": "Organizery do spiżarni",
+   "sv": "Organizers för skafferiet"
+  },
+  "under-sink-storage-organizers": {
+   "en": "Under-Sink Storage & Organizers",
+   "de": "Unterschrank-Organizer für Spüle & Waschbecken",
+   "fr": "Rangements sous évier",
+   "es": "Organizadores bajo el fregadero",
+   "it": "Organizer sottolavello",
+   "nl": "Organizers voor onder de gootsteen",
+   "pl": "Organizery pod zlew",
+   "sv": "Förvaring under diskbänken"
+  },
+  "space-saving-dining-sets": {
+   "en": "Space-Saving Dining Sets",
+   "de": "Platzsparende Essgruppen",
+   "fr": "Ensembles de salle à manger gain de place",
+   "es": "Conjuntos de comedor que ahorran espacio",
+   "it": "Set da pranzo salvaspazio",
+   "nl": "Ruimtebesparende eethoeken",
+   "pl": "Zestawy do jadalni oszczędzające miejsce",
+   "sv": "Platssmarta matgrupper"
+  },
+  "small-bathroom-storage-ideas": {
+   "en": "Small Bathroom Storage Ideas",
+   "de": "Stauraum-Ideen fürs kleine Bad",
+   "fr": "Rangement pour petite salle de bain",
+   "es": "Almacenaje para baños pequeños",
+   "it": "Contenitori per bagni piccoli",
+   "nl": "Opbergen in een kleine badkamer",
+   "pl": "Przechowywanie w małej łazience",
+   "sv": "Förvaring i litet badrum"
+  },
+  "laundry-solutions-small-apartments": {
+   "en": "Laundry Solutions",
+   "de": "Wäsche & Waschen",
+   "fr": "Solutions pour le linge",
+   "es": "Soluciones para la colada",
+   "it": "Soluzioni per il bucato",
+   "nl": "Wasoplossingen",
+   "pl": "Pranie i suszenie",
+   "sv": "Tvättlösningar"
+  },
+  "cleaning-tidying-small-apartments": {
+   "en": "Cleaning & Tidying Essentials",
+   "de": "Putz- & Aufräum-Helfer",
+   "fr": "Indispensables du ménage",
+   "es": "Básicos de limpieza",
+   "it": "Essenziali per la pulizia",
+   "nl": "Schoonmaakbasics",
+   "pl": "Niezbędnik do sprzątania",
+   "sv": "Städbasics"
+  },
+  "multifunctional-furniture-studio": {
+   "en": "Multi-Functional Furniture for Studios",
+   "de": "Multifunktionale Möbel fürs Studio-Apartment",
+   "fr": "Meubles multifonctions pour studio",
+   "es": "Muebles multifunción para estudios",
+   "it": "Mobili multifunzione per monolocali",
+   "nl": "Multifunctionele meubels voor studio's",
+   "pl": "Meble wielofunkcyjne do kawalerki",
+   "sv": "Multifunktionella möbler för etta"
+  },
+  "small-space-home-office-desks": {
+   "en": "Small-Space Home Office Desks",
+   "de": "Schreibtische fürs kleine Homeoffice",
+   "fr": "Bureaux pour petit espace",
+   "es": "Escritorios para espacios pequeños",
+   "it": "Scrivanie per spazi piccoli",
+   "nl": "Bureaus voor kleine ruimtes",
+   "pl": "Biurka do małych przestrzeni",
+   "sv": "Skrivbord för små ytor"
+  },
+  "room-dividers-studio-apartments": {
+   "en": "Room Dividers for Studios",
+   "de": "Raumteiler fürs Einzimmer-Apartment",
+   "fr": "Séparateurs de pièce pour studio",
+   "es": "Separadores de ambientes para estudios",
+   "it": "Divisori per monolocali",
+   "nl": "Roomdividers voor studio's",
+   "pl": "Parawany i ścianki działowe do kawalerki",
+   "sv": "Rumsavdelare för etta"
+  },
+  "dorm-room-storage-organization-ideas": {
+   "en": "Dorm Room Storage Ideas",
+   "de": "Stauraum-Ideen fürs Wohnheimzimmer",
+   "fr": "Rangement pour chambre étudiante",
+   "es": "Almacenaje para residencia de estudiantes",
+   "it": "Contenitori per stanze universitarie",
+   "nl": "Opbergen op een studentenkamer",
+   "pl": "Przechowywanie w pokoju w akademiku",
+   "sv": "Förvaring i studentrum"
+  },
+  "smart-home-compact-tech-apartments": {
+   "en": "Smart Home & Compact Tech",
+   "de": "Smart Home & kompakte Technik",
+   "fr": "Maison connectée & tech compacte",
+   "es": "Hogar inteligente y tecnología compacta",
+   "it": "Smart home & tecnologia compatta",
+   "nl": "Smart home & compacte tech",
+   "pl": "Inteligentny dom i kompaktowa elektronika",
+   "sv": "Smart hem & kompakt teknik"
+  },
+  "entryway-storage-benches": {
+   "en": "Entryway Storage Benches",
+   "de": "Sitzbänke mit Stauraum für den Flur",
+   "fr": "Bancs de rangement pour l'entrée",
+   "es": "Bancos zapateros para el recibidor",
+   "it": "Panche portaoggetti per l'ingresso",
+   "nl": "Opbergbankjes voor de hal",
+   "pl": "Ławki z schowkiem do przedpokoju",
+   "sv": "Förvaringsbänkar för hallen"
+  },
+  "balcony-small-patio-furniture": {
+   "en": "Balcony & Small Patio Furniture",
+   "de": "Möbel für Balkon & kleine Terrasse",
+   "fr": "Mobilier de balcon & petite terrasse",
+   "es": "Muebles para balcón y terraza pequeña",
+   "it": "Arredo per balcone & piccolo terrazzo",
+   "nl": "Balkon- & kleine terrasmeubels",
+   "pl": "Meble na balkon i mały taras",
+   "sv": "Balkong- & små uteplatsmöbler"
+  },
+  "no-drill-wall-shelves": {
+   "en": "No-Drill Wall Shelves",
+   "de": "Wandregale ohne Bohren",
+   "fr": "Étagères murales sans percer",
+   "es": "Estanterías de pared sin taladrar",
+   "it": "Mensole senza forare",
+   "nl": "Wandplanken zonder boren",
+   "pl": "Półki ścienne bez wiercenia",
+   "sv": "Vägghyllor utan att borra"
+  },
+  "command-hooks-adhesive-wall-organizers": {
+   "en": "Command Hooks & Adhesive Organizers",
+   "de": "Klebehaken & Organizer ohne Bohren",
+   "fr": "Crochets adhésifs & organiseurs",
+   "es": "Ganchos adhesivos y organizadores",
+   "it": "Ganci adesivi & organizer",
+   "nl": "Plakhaken & organizers",
+   "pl": "Haczyki samoprzylepne i organizery",
+   "sv": "Självhäftande krokar & organizers"
+  },
+  "no-drill-curtain-rods-tension-rods": {
+   "en": "No-Drill Curtain & Tension Rods",
+   "de": "Gardinen- & Klemmstangen ohne Bohren",
+   "fr": "Tringles à rideaux & tringles extensibles sans percer",
+   "es": "Barras de cortina y barras extensibles sin taladrar",
+   "it": "Bastoni per tende & aste a pressione senza forare",
+   "nl": "Gordijnroedes & klemroedes zonder boren",
+   "pl": "Karnisze i drążki rozporowe bez wiercenia",
+   "sv": "Gardinstänger & spännstänger utan att borra"
+  },
+  "wall-decor-removable-art-renters": {
+   "en": "Wall Decor & Removable Art",
+   "de": "Wanddeko & ablösbare Bilder",
+   "fr": "Déco murale & cadres amovibles",
+   "es": "Decoración de pared y cuadros removibles",
+   "it": "Decorazioni da parete & quadri rimovibili",
+   "nl": "Wanddecoratie & verwijderbare kunst",
+   "pl": "Dekoracje ścienne i zdejmowane obrazy",
+   "sv": "Väggdekor & avtagbar konst"
+  },
+  "mirrors-for-small-rooms": {
+   "en": "Best Mirrors for Small Rooms",
+   "de": "Spiegel für kleine Räume",
+   "fr": "Miroirs pour petites pièces",
+   "es": "Espejos para habitaciones pequeñas",
+   "it": "Specchi per stanze piccole",
+   "nl": "Spiegels voor kleine kamers",
+   "pl": "Lustra do małych pomieszczeń",
+   "sv": "Speglar för små rum"
+  },
+  "no-wiring-lighting-ideas": {
+   "en": "No-Wiring Lighting Ideas",
+   "de": "Licht ohne Elektriker",
+   "fr": "Éclairage sans câblage",
+   "es": "Iluminación sin instalación eléctrica",
+   "it": "Luci senza impianto elettrico",
+   "nl": "Verlichting zonder bedrading",
+   "pl": "Oświetlenie bez kucia ścian",
+   "sv": "Belysning utan elinstallation"
+  },
+  "indoor-plants-planters-small-apartments": {
+   "en": "Indoor Plants & Planters",
+   "de": "Zimmerpflanzen & Übertöpfe",
+   "fr": "Plantes d'intérieur & cache-pots",
+   "es": "Plantas de interior y macetas",
+   "it": "Piante da interno & vasi",
+   "nl": "Kamerplanten & bloempotten",
+   "pl": "Rośliny doniczkowe i osłonki",
+   "sv": "Krukväxter & krukor"
+  },
+  "gifts-for-renters-small-apartments": {
+   "en": "Holiday Gifts for Renters",
+   "de": "Weihnachtsgeschenke für Mieter",
+   "fr": "Cadeaux de Noël pour locataires",
+   "es": "Regalos navideños para inquilinos",
+   "it": "Regali di Natale per chi è in affitto",
+   "nl": "Kerstcadeaus voor huurders",
+   "pl": "Prezenty świąteczne dla najemców",
+   "sv": "Julklappar för hyresgäster"
+  },
+  "housewarming-gifts-small-apartments": {
+   "en": "Housewarming Gifts",
+   "de": "Geschenke zum Einzug",
+   "fr": "Cadeaux de crémaillère",
+   "es": "Regalos de inauguración",
+   "it": "Regali per la casa nuova",
+   "nl": "Housewarming-cadeaus",
+   "pl": "Prezenty na parapetówkę",
+   "sv": "Inflyttningspresenter"
+  },
+  "valentines-day-gifts-cozy-home": {
+   "en": "Valentine's Day Gifts",
+   "de": "Valentinstagsgeschenke",
+   "fr": "Cadeaux de Saint-Valentin",
+   "es": "Regalos de San Valentín",
+   "it": "Regali di San Valentino",
+   "nl": "Valentijnscadeaus",
+   "pl": "Prezenty walentynkowe",
+   "sv": "Alla hjärtans dag-presenter"
+  },
+  "robot-vacuums-small-apartments": {
+   "en": "Robot Vacuums"
+  },
+  "cordless-stick-vacuums-small-apartments": {
+   "en": "Cordless Stick Vacuums"
+  },
+  "air-purifiers-small-apartments": {
+   "en": "Air Purifiers"
+  },
+  "dehumidifiers-small-apartments": {
+   "en": "Dehumidifiers"
+  },
+  "space-heaters-small-rooms": {
+   "en": "Space Heaters"
+  },
+  "guest-beds-small-apartments": {
+   "en": "Guest Beds & Sofa Beds"
+  },
+  "washable-rugs-small-living-rooms": {
+   "en": "Washable Rugs"
+  },
+  "compact-kitchen-appliances-small-apartments": {
+   "en": "Compact Kitchen Appliances"
+  },
+  "home-gym-small-apartments": {
+   "en": "Home Gym"
+  },
+  "pet-furniture-small-apartments": {
+   "en": "Pet Furniture"
+  }
+ }
+}
