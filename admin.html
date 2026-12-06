@@ -262,7 +262,11 @@ async function renderAmazon(amazon){
   const rank = ([k,v]) => sent[k] ? -1 : (v.kind!=='dp' || nok[k]) ? 0 : (!saved[k]||now-saved[k]>old) ? 1 : 2;
   const rows=[...amazon.entries()].sort((a,b)=>(rank(a)-rank(b))||((saved[a[0]]||0)-(saved[b[0]]||0)));
   const fix = rows.filter(r=>rank(r)===0).length, due = rows.filter(r=>rank(r)===1).length;
-  const box = k => `<div style="margin-top:6px;display:flex;gap:6px"><input data-k="${esc(k)}" placeholder="lipește aici linkul produsului corect de pe amazon.com" style="flex:1;min-width:0;padding:6px;border:1px solid #ccc;border-radius:6px"><button data-k="${esc(k)}" onclick="saveLink(this)">Salvează</button></div>`;
+  const term = v => (v.name||v.text||'').replace(/^\s*\d+[.)]\s*/,'').replace(/^(Caută|Cauta):\s*/i,'').replace(/\([^)]*\)/g,' ')
+      .replace(/\b\d+(\.\d+)?\s*-?\s*(pack|pk|count|ct|pcs|pieces|piece|set|sets|hooks|strips|pairs|rolls|oz|ml|lbs?|qt|inch|in)\b/gi,' ')
+      .replace(/\b(pack|set) of \d+\b/gi,' ').replace(/[,;|–-]+\s*$/,'').replace(/\s+/g,' ').trim();
+  const hunt = (k,v) => { const q=term(v); return q ? `<div class="hint" style="margin-top:6px">🔎 <a href="https://www.amazon.com/s?k=${encodeURIComponent(q)}&language=en_US" target="_blank" rel="noopener"><b>Caută înlocuitor pe Amazon: „${esc(q)}”</b></a><br>Alege unul cu <b>Overall Pick</b> sau <b>Best Seller</b>, fără „Sponsored”, și verifică pe pagina lui să nu scrie „Frequently returned item”. Deschide-l, copiază linkul și lipește-l mai jos.</div>` : ''; };
+  const box = (k,v) => (v ? hunt(k,v) : '') + `<div style="margin-top:6px;display:flex;gap:6px"><input data-k="${esc(k)}" placeholder="lipește aici linkul produsului corect de pe amazon.com" style="flex:1;min-width:0;padding:6px;border:1px solid #ccc;border-radius:6px"><button data-k="${esc(k)}" onclick="saveLink(this)">Salvează</button></div>`;
   const newLink = s => s && s.asin ? `<div class="hint">link nou: <a href="https://www.amazon.com/dp/${esc(s.asin)}?th=1&psc=1&language=en_US" target="_blank" rel="noopener">amazon.com/dp/${esc(s.asin)}</a></div>` : (s && s.link ? `<div class="hint">link nou: ${esc(s.link.slice(0,80))}</div>` : '');
   const savedRows = rows.filter(([k])=>sent[k]);
   // salvate a căror veche intrare nu mai e pe site = deja aplicate (le arătăm sus o vreme, apoi rămân în istoric)
@@ -286,7 +290,7 @@ async function renderAmazon(amazon){
       const h = hist.find(x=>'dp:'+x.asin===k);
       if (v.kind==='s') { st = '<span class="bad">Listă, nu produs: de înlocuit</span>'; act = box(k); }
       else if (v.kind==='short') { st = '<span class="warn">Robotul află încă produsul din linkul scurt</span>'; act = box(k); }
-      else if (nok[k]) { st = '<span class="bad">NOK: de înlocuit</span>'; act = box(k); }
+      else if (nok[k]) { st = '<span class="bad">NOK: de înlocuit</span>'; act = box(k,v); }
       else { st = h && t===h.t ? `<span class="ok">Pus de tine ✓ ${new Date(t).toLocaleDateString('ro-RO')}</span>` : t?`<span class="${now-t>old?'bad':'ok'}">OK ${new Date(t).toLocaleDateString('ro-RO')}</span>`:'<span class="warn">neverificat</span>';
              act = `<button data-k="${esc(k)}" onclick="markOk(this)">OK</button> <button data-k="${esc(k)}" onclick="markNok(this)" style="color:#c62828">NOK</button>`; }
       return `<tr><td><a href="${esc(v.href)}" target="_blank" rel="noopener noreferrer">${esc(v.text)}</a>${v.kind==='s'&&v.head?`<div class="hint">pe pagină, sub titlul: ${esc(v.head)}</div>`:''}${(v.kind!=='dp'||nok[k])?act:''}</td><td>${[...v.pages].map(p=>esc(short(p))).join('<br>')}</td><td>${st}</td><td>${v.kind==='dp'&&!nok[k]?act:''}</td></tr>`; }).join('')+
