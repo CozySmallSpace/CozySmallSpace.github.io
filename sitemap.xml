@@ -253,17 +253,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/de/kleiderschrank-kleines-zimmer.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cozysmallspace.org/de/wandregale-ohne-bohren.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cozysmallspace.org/es/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -273,7 +263,27 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/fr/crochets-adhesifs-sans-percer.html</loc>
+    <loc>https://cozysmallspace.org/de/sitzbank-mit-stauraum-flur.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/es/mueble-tv-salon-pequeno.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/fr/etagere-murale-sans-percer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/it/bastone-tenda-senza-forare.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -319,6 +329,16 @@
   </url>
   <url>
     <loc>https://cozysmallspace.org/it/bastone-tenda-senza-forare.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/halbankje-met-opbergruimte.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/nl/plakhaakjes-zonder-boren.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -431,6 +451,37 @@
     <loc>https://cozysmallspace.org/nl/plakhaakjes-zonder-boren.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/pl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/pl/szafka-rtv-maly-salon.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/pl/szafa-do-malego-pokoju.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/pl/lozko-z-pojemnikiem-oszczedzajace-miejsce.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/pl/karnisz-bez-wiercenia.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/gifts-for-renters-small-apartments.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://cozysmallspace.org/de/</loc>
@@ -703,9 +754,48 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cozysmallspace.org/gifts-for-renters-small-apartments.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://cozysmallspace.org/sv/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/vagghylla-utan-att-borra.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/tv-bank-litet-vardagsrum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/hallbank-med-forvaring.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/garderob-litet-sovrum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/liten-hornsoffa-litet-vardagsrum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/sang-med-forvaring-platsbesparande.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/sjalvhaftande-krokar-utan-att-borra.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cozysmallspace.org/sv/gardinstang-utan-att-borra.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
