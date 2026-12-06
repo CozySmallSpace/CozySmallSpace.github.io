@@ -72,7 +72,7 @@
   <div id="out"></div>
   <div class="card" id="amzCard" style="display:none">
     <b>Produse Amazon (verificare manuală)</b>
-    <div class="hint">Amazon nu permite verificarea automată a produselor, așa că aici ai lista lor. Linkurile se deschid direct pe amazon.com (magazinul din SUA), nu pe amazon.de. Dacă Amazon îți cere locația, alege „United States”. Un link bun duce direct la produs; dacă duce la o listă, e de înlocuit (vezi mai jos). Deschide fiecare produs: dacă există și e în stoc, apasă „OK”; dacă nu, apasă „NOK” și lipești linkul unui produs bun în locul lui. Robotul pune linkul nou pe toate paginile în max. 15 minute. Bifa se ține minte în acest browser și apare cu roșu dacă e mai veche de 30 de zile.</div>
+    <div class="hint">Amazon nu permite verificarea automată a produselor, așa că aici ai lista lor. Linkurile se deschid direct pe amazon.com (magazinul din SUA), nu pe amazon.de. Dacă Amazon îți cere locația, alege „United States”. Un link bun duce direct la produs; dacă duce la o listă, e de înlocuit (vezi mai jos). Deschide fiecare produs: dacă există și e în stoc, apasă „OK”; dacă nu, apasă „NOK” și lipești linkul unui produs bun în locul lui. Robotul pune linkul nou pe toate paginile în 1–2 minute. Bifa se ține minte în acest browser și apare cu roșu dacă e mai veche de 30 de zile.</div>
     <div id="amzList"></div>
   </div>
 </section>
@@ -271,14 +271,14 @@ async function renderAmazon(amazon){
   document.getElementById('amzList').innerHTML =
     ((savedRows.length||gone.length) ? `<div style="background:#eef7ee;border:1px solid #cfe6cf;border-radius:8px;padding:10px 12px;margin-bottom:10px"><b class="ok">Linkuri salvate de tine</b><table>`+
       savedRows.map(([k,v])=>{ const s=sent[k], ap=matchHist(k,s,hist);
-        return `<tr><td>${esc(s.name||v.name||v.text)}${newLink(s)}</td><td>${ap?`<span class="ok"><b>Aplicat ✓</b> ${fmt(ap.t)}</span> <span class="hint">(apasă din nou „Rulează auditul” ca să dispară de aici)</span>`:`<span class="ok"><b>Salvat ✓</b> ${fmt(s.t)}</span><br><span class="hint">se pune pe site în max. 15 min</span>`}</td></tr>`; }).join('')+
+        return `<tr><td>${esc(s.name||v.name||v.text)}${newLink(s)}</td><td>${ap?`<span class="ok"><b>Aplicat ✓</b> ${fmt(ap.t)}</span> <span class="hint">(apasă din nou „Rulează auditul” ca să dispară de aici)</span>`:`<span class="ok"><b>Salvat ✓</b> ${fmt(s.t)}</span><br><span class="hint">se pune pe site în 1–2 minute</span>`}</td></tr>`; }).join('')+
       gone.map(([k,s])=>{ const ap=matchHist(k,s,hist); const s2 = ap && !s.asin ? Object.assign({},s,{asin:ap.asin}) : s; return `<tr><td>${esc(s.name||(ap&&ap.name)||k)}${newLink(s2)}</td><td><span class="ok"><b>Aplicat ✓</b> ${ap?fmt(ap.t):''}</span> <span class="hint">e acum pe toate paginile</span></td></tr>`; }).join('')+
       `</table></div>` : '')+
     `<p class="${fix?'bad':'ok'}"><b>${fix} produse de înlocuit</b>: duc la o listă de produse (link de căutare) sau le-ai dat NOK. </p><ol class="hint" style="margin:4px 0 10px">
 <li>Apasă pe numele produsului: se deschide amazon.com cu căutarea.</li>
 <li>Alege rezultatul care are <b>aceeași marcă și același model</b> ca numele din listă și multe recenzii (stele). <b>Sari peste cele cu „Sponsored”.</b> Dacă nu e exact modelul, ia-l pe cel mai apropiat de la aceeași marcă.</li>
 <li>Deschide-l, copiază linkul din bara de adrese (sau „Get Link” din SiteStripe), lipește-l în căsuță și apasă „Salvează”.</li>
-<li>Rândul rămâne sus, cu verde „Salvat ✓”, iar după ce robotul îl pune pe site (max. 15 minute) scrie „Aplicat ✓”. Toate apar și în „Istoric înlocuiri” mai jos.</li></ol>`+
+<li>Rândul rămâne sus, cu verde „Salvat ✓”, iar după ce robotul îl pune pe site (în 1–2 minute) scrie „Aplicat ✓”. Toate apar și în „Istoric înlocuiri” mai jos.</li></ol>`+
     `<p class="${due?'warn':'ok'}"><b>${due} produse de verificat</b> (neverificate sau verificate acum peste 30 de zile): deschide-l, apoi „OK” dacă există și e în stoc, sau „NOK” dacă nu.</p>`+
     `<details ${fix||due?'open':''}><summary>Arată lista</summary><table><tr><th>Produs</th><th>Pagini</th><th>Stare</th><th></th></tr>`+
     rows.filter(([k])=>!sent[k]).map(([k,v])=>{ const t=saved[k];
@@ -305,7 +305,7 @@ function renderHistory(sent, hist){
   items.sort((a,b)=>(Math.max(b.saved,b.applied))-(Math.max(a.saved,a.applied)));
   return `<details ${items.length?'open':''} style="margin-top:12px"><summary>Istoric înlocuiri (${items.length})</summary>`+
     (items.length ? `<table><tr><th>Produs vechi</th><th>Link nou</th><th>Salvat</th><th>Stare</th></tr>`+
-      items.map(x=>`<tr><td>${esc(x.name.replace(/^Caută:\s*/,'căutare: '))}</td><td>${x.asin?`<a href="https://www.amazon.com/dp/${esc(x.asin)}?th=1&psc=1&language=en_US" target="_blank" rel="noopener">amazon.com/dp/${esc(x.asin)}</a>`:esc(x.link.slice(0,60))}</td><td>${x.saved?fmt(x.saved):'<span class="hint">alt browser</span>'}</td><td>${x.applied?`<span class="ok">Aplicat ✓ ${fmt(x.applied)}</span>`:'<span class="warn">În curs (max. 15 min)</span>'}</td></tr>`).join('')+`</table>`
+      items.map(x=>`<tr><td>${esc(x.name.replace(/^Caută:\s*/,'căutare: '))}</td><td>${x.asin?`<a href="https://www.amazon.com/dp/${esc(x.asin)}?th=1&psc=1&language=en_US" target="_blank" rel="noopener">amazon.com/dp/${esc(x.asin)}</a>`:esc(x.link.slice(0,60))}</td><td>${x.saved?fmt(x.saved):'<span class="hint">alt browser</span>'}</td><td>${x.applied?`<span class="ok">Aplicat ✓ ${fmt(x.applied)}</span>`:'<span class="warn">În curs (1–2 min)</span>'}</td></tr>`).join('')+`</table>`
       : '<p class="hint">Încă nimic.</p>')+`</details>`;
 }
 function markNok(btn){
