@@ -836,12 +836,12 @@
   io.observe(el);
 })();
 </script>
-<script id="lang-switch-js">document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switch[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});</script>
 <script id="rail-nav-js">(function(){
 function upd(r){var end=r.scrollLeft+r.clientWidth>=r.scrollWidth-4;r.classList.toggle('at-end',end);
 document.querySelectorAll('.rail-nav button[data-rail="'+r.id+'"]').forEach(function(b){b.disabled=(b.dataset.dir==='-1')?r.scrollLeft<4:end;});}
 document.querySelectorAll('.guide-rail').forEach(function(r){upd(r);r.addEventListener('scroll',function(){upd(r);},{passive:true});window.addEventListener('resize',function(){upd(r);});});
 document.addEventListener('click',function(e){var b=e.target.closest('.rail-nav button');if(!b)return;var r=document.getElementById(b.dataset.rail);if(r)r.scrollBy({left:(+b.dataset.dir)*r.clientWidth*0.85,behavior:'smooth'});});
 })();</script>
+<script id="lang-switch-js">document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switch[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});</script>
 </body>
 </html>

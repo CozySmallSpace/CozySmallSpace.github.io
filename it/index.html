@@ -46,7 +46,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap">
-<link rel="stylesheet" href="/style.css?v=32">
+<link rel="stylesheet" href="/style.css?v=33">
 <link rel="canonical" href="https://cozysmallspace.org/it/">
 <link rel="alternate" hreflang="en" href="https://cozysmallspace.org/">
 <link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/">
@@ -296,6 +296,7 @@
   <div class="rail-section">
     <div class="rail-head">
       <div><h2>Contenitori &amp; organizzazione</h2><span class="rail-count">8 guide</span></div>
+      <div class="rail-nav"><button type="button" aria-label="Scorri a sinistra" data-rail="rail-storage" data-dir="-1">&#8592;</button><button type="button" aria-label="Scorri a destra" data-rail="rail-storage" data-dir="1">&#8594;</button></div>
     </div>
     <div class="guide-rail" id="rail-storage">
     <a href="/it/armadio-guardaroba-camera-piccola.html" class="guide-card" data-category="storage">
@@ -360,6 +361,7 @@
   <div class="rail-section">
     <div class="rail-head">
       <div><h2>Mobili multifunzione</h2><span class="rail-count">11 guide</span></div>
+      <div class="rail-nav"><button type="button" aria-label="Scorri a sinistra" data-rail="rail-furniture" data-dir="-1">&#8592;</button><button type="button" aria-label="Scorri a destra" data-rail="rail-furniture" data-dir="1">&#8594;</button></div>
     </div>
     <div class="guide-rail" id="rail-furniture">
     <a href="/it/letto-contenitore-salvaspazio.html" class="guide-card" data-category="furniture">
@@ -524,20 +526,51 @@
   <div class="newsletter-msg"></div>
 </div>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <span>© 2026 CozySmallSpace</span>
-    <span class="footer-links">
-      <a href="/" hreflang="en" lang="en" class="lang-link">English</a>
-      <a href="/de/" hreflang="de" lang="de" class="lang-link">Deutsch</a>
-      <a href="/es/" hreflang="es" lang="es" class="lang-link">Español</a>
-      <a href="/fr/" hreflang="fr" lang="fr" class="lang-link">Français</a>
-      <a href="/nl/" hreflang="nl" lang="nl" class="lang-link">Nederlands</a>
-      <a href="/pl/" hreflang="pl" lang="pl" class="lang-link">Polski</a>
-      <a href="/sv/" hreflang="sv" lang="sv" class="lang-link">Svenska</a>
-      <a href="/affiliate-disclosure.html">Informativa affiliazioni</a>
-      <a href="/privacy-policy.html">Privacy</a>
-    </span>
+<footer class="site-footer footer-pro">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="/it/" class="footer-logo">CozySmallSpace</a>
+      <p>Guide all'acquisto indipendenti e adatte a chi è in affitto, per appartamenti piccoli, monolocali e stanze universitarie. Selezioniamo i prodotti perché tu non sprechi soldi in cose che non vanno bene.</p>
+      <p class="footer-assoc">In qualità di Affiliato Amazon, CozySmallSpace riceve un guadagno dagli acquisti idonei. Questo non decide mai quale prodotto consigliamo.</p>
+    </div>
+    <div>
+      <h4>Guide popolari</h4>
+      <ul>
+        <li><a href="/it/mensole-senza-forare.html">Mensole senza forare</a></li>
+        <li><a href="/murphy-wall-beds-small-bedrooms.html">Letti a scomparsa</a></li>
+        <li><a href="/it/divano-angolare-piccolo-soggiorno.html">Divani angolari compatti</a></li>
+        <li><a href="/kitchen-storage-small-apartments.html">Contenitori per la cucina</a></li>
+        <li><a href="/no-wiring-lighting-ideas.html">Luci senza impianto</a></li>
+        <li><a href="/gifts-for-renters-small-apartments.html">Guida ai regali</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>CozySmallSpace</h4>
+      <ul>
+        <li><a href="/about.html">Chi siamo</a></li>
+        <li><a href="/about.html#how-we-choose">Come scegliamo i prodotti</a></li>
+        <li><a href="/space-planner.html">Pianificatore</a></li>
+        <li><a href="/tips-and-guides.html">Consigli &amp; guide</a></li>
+        <li><a href="/faq.html">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Lingue</h4>
+      <ul>
+        <li><a href="/" hreflang="en">English</a></li>
+        <li><a href="/de/" hreflang="de" class="lang-link">Deutsch</a></li>
+        <li><a href="/es/" hreflang="es" class="lang-link">Español</a></li>
+        <li><a href="/fr/" hreflang="fr" class="lang-link">Français</a></li>
+        <li><a href="/it/" hreflang="it" class="lang-link">Italiano</a></li>
+        <li><a href="/nl/" hreflang="nl" class="lang-link">Nederlands</a></li>
+        <li><a href="/pl/" hreflang="pl" class="lang-link">Polski</a></li>
+        <li><a href="/sv/" hreflang="sv" class="lang-link">Svenska</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 CozySmallSpace. Tutti i diritti riservati.</span>
+    <span><a href="/affiliate-disclosure.html">Informativa affiliazioni</a> · <a href="/privacy-policy.html">Privacy</a></span>
   </div>
 </footer>
 
@@ -804,7 +837,13 @@
   io.observe(el);
 })();
 </script>
-<style>.fav-btn{display:none!important}</style>
+<script id="rail-nav-js">(function(){
+function upd(r){var end=r.scrollLeft+r.clientWidth>=r.scrollWidth-4;r.classList.toggle('at-end',end);
+document.querySelectorAll('.rail-nav button[data-rail="'+r.id+'"]').forEach(function(b){b.disabled=(b.dataset.dir==='-1')?r.scrollLeft<4:end;});}
+document.querySelectorAll('.guide-rail').forEach(function(r){upd(r);r.addEventListener('scroll',function(){upd(r);},{passive:true});window.addEventListener('resize',function(){upd(r);});});
+document.addEventListener('click',function(e){var b=e.target.closest('.rail-nav button');if(!b)return;var r=document.getElementById(b.dataset.rail);if(r)r.scrollBy({left:(+b.dataset.dir)*r.clientWidth*0.85,behavior:'smooth'});});
+})();</script>
+<style>.fav-btn{display:none!important}.compare-table td:nth-child(3)::before{content:"Ideale per: "!important}</style>
 <script>
 (function(){
   var T={"Compare": "Confronta", "Compare →": "Confronta →", "Clear": "Azzera", "Compare picks": "Confronta i modelli", "Check price on Amazon →": "Vedi il prezzo su Amazon →"}, SEL="selezionati";
