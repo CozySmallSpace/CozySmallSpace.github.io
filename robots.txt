@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /seo-robot/
 
 Sitemap: https://cozysmallspace.org/sitemap.xml

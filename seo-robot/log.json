@@ -1,0 +1,36 @@
+{
+  "changes": [
+    {
+      "date": "2026-12-07",
+      "page": "tv-stands-media-consoles.html",
+      "backup": "2026-12-07_tv-stands-media-consoles.html.bak",
+      "before": {
+        "clicks": 0,
+        "impressions": 194,
+        "position": 22.0,
+        "ctr": 0.0
+      },
+      "hash_after": "93766ddc4d50b1cd",
+      "old_title": "Best TV Stands & Media Consoles for Small Living Rooms — CozySmallSpace",
+      "new_title": "Small TV Stands & Media Consoles for Tiny Living Rooms",
+      "added_faq": 2,
+      "intro_changed": false
+    },
+    {
+      "date": "2026-12-07",
+      "page": "compact-wardrobes-closet-systems.html",
+      "backup": "2026-12-07_compact-wardrobes-closet-systems.html.bak",
+      "before": {
+        "clicks": 0,
+        "impressions": 258,
+        "position": 30.7,
+        "ctr": 0.0
+      },
+      "hash_after": "36beac1d3e1b45a5",
+      "old_title": "Best Compact Wardrobes & Closet Systems for Small Bedrooms — CozySmallSpace",
+      "new_title": "Small Wardrobes & Compact Closets for Small Bedrooms",
+      "added_faq": 2,
+      "intro_changed": false
+    }
+  ]
+}
