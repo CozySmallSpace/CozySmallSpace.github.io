@@ -232,11 +232,11 @@ function plannerBuildPlan(state){
       if (free(pool[i]) && pool[i].matchedPriorities.indexOf(p) !== -1){ take(pool[i]); break; }
     }
   });
-  /* 2) fill up to 6 with affordable picks, one per need (no 3 beds), while the budget still covers them */
+  /* 2) fill up to 6 with affordable picks, one per need (no 3 beds), only while the budget covers each starting price */
   for (var i=0;i<pool.length && picks.length < 6;i++){
     var x = pool[i];
     if (!free(x) || x.over || x.score <= 0) continue;
-    if (picks.length >= 2 && committed + x.cat.price[0] > budget) continue;
+    if (picks.length && committed + x.cat.price[0] > budget) continue;
     take(x);
   }
 
