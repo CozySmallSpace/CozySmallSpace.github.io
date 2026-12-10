@@ -46,6 +46,15 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap"></noscript>
 <link rel="stylesheet" href="style.css?v=34">
 <link rel="canonical" href="https://cozysmallspace.org/space-planner.html">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/space-planner.html">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/raumplaner.html">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/planificador-espacios.html">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/planificateur-espace.html">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/pianificatore-spazi.html">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/ruimteplanner.html">
+<link rel="alternate" hreflang="pl" href="https://cozysmallspace.org/pl/planer-przestrzeni.html">
+<link rel="alternate" hreflang="sv" href="https://cozysmallspace.org/sv/rumsplanerare.html">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/space-planner.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,7 +138,7 @@
     <div class="hdr-actions">
       <button type="button" class="hdr-icon hdr-search-btn" aria-label="Search guides…"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <a class="hdr-icon hdr-saved" href="/favorites.html" aria-label="Saved" title="Saved"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="hdr-count" hidden></span></a>
-      <details class="lang-switch"><summary aria-label="Language">&#127760; EN &#9662;</summary><div class="lang-switch-menu"><a href="/space-planner.html" hreflang="en" lang="en" aria-current="true">English<span>EN</span></a><a href="/de/" hreflang="de" lang="de">Deutsch<span>DE</span></a><a href="/fr/" hreflang="fr" lang="fr">Français<span>FR</span></a><a href="/es/" hreflang="es" lang="es">Español<span>ES</span></a><a href="/it/" hreflang="it" lang="it">Italiano<span>IT</span></a><a href="/nl/" hreflang="nl" lang="nl">Nederlands<span>NL</span></a><a href="/pl/" hreflang="pl" lang="pl">Polski<span>PL</span></a><a href="/sv/" hreflang="sv" lang="sv">Svenska<span>SV</span></a></div></details>
+      <details class="lang-switch"><summary aria-label="Language">&#127760; EN &#9662;</summary><div class="lang-switch-menu"><a href="/space-planner.html" hreflang="en" lang="en" aria-current="true">English<span>EN</span></a><a href="/de/raumplaner.html" hreflang="de" lang="de">Deutsch<span>DE</span></a><a href="/fr/planificateur-espace.html" hreflang="fr" lang="fr">Français<span>FR</span></a><a href="/es/planificador-espacios.html" hreflang="es" lang="es">Español<span>ES</span></a><a href="/it/pianificatore-spazi.html" hreflang="it" lang="it">Italiano<span>IT</span></a><a href="/nl/ruimteplanner.html" hreflang="nl" lang="nl">Nederlands<span>NL</span></a><a href="/pl/planer-przestrzeni.html" hreflang="pl" lang="pl">Polski<span>PL</span></a><a href="/sv/rumsplanerare.html" hreflang="sv" lang="sv">Svenska<span>SV</span></a></div></details>
       <button type="button" class="hdr-icon hdr-burger" aria-label="Menu" aria-expanded="false" aria-controls="hdr-mega" data-close="Close"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -483,6 +492,11 @@
 
   /* ---- Results rendering ---- */
   var TIERS = ['Budget','Mid-range','Premium'];
+  function guideText(x, t){
+    /* translated page linking to an English-only guide: say so */
+    if (window.PLANNER_T && !(window.PLANNER_LINKS && PLANNER_LINKS[x.cat.slug])) return t.replace(/\s*→$/, '') + ' (EN) →';
+    return t;
+  }
   function renderResults(){
     var picks = plannerBuildPlan(state);
 
@@ -509,6 +523,7 @@
       var chips = plannerReasonChips(x, state);
       var all = (window.PLANNER_PRODUCTS_LOCAL && PLANNER_PRODUCTS_LOCAL[x.cat.slug]) || (window.PLANNER_PRODUCTS && PLANNER_PRODUCTS[x.cat.slug]) || [];
       var prods = plannerPickProducts(x, 2);
+      var localProds = !window.PLANNER_T || (window.PLANNER_PRODUCTS_LOCAL && PLANNER_PRODUCTS_LOCAL[x.cat.slug]);
       var guide = plannerGuideUrl(x.cat.slug);
       var stepLabel = x.over ? PT('Worth saving for') : (x.step === 1 ? PT('Step {n} · Start here', {n:1}) : PT('Step {n}', {n:x.step}));
       return '<div class="plan-card" data-slug="'+x.cat.slug+'">' +
@@ -522,11 +537,11 @@
             return '<div class="pp-item">' +
               '<div class="prod-title pp-name">'+esc(p.n)+'</div>' +
               '<span class="pp-tier t'+p.t+'">'+esc(PT(TIERS[p.t]))+'</span>' +
-              (p.b ? '<p class="pp-best">'+esc(PT('Best for:'))+' '+esc(p.b)+'</p>' : '') +
+              (p.b && localProds ? '<p class="pp-best">'+esc(PT('Best for:'))+' '+esc(p.b)+'</p>' : '') +
               '<div class="buy-row"><a class="buy-btn" href="'+esc(p.u)+'" target="_blank" rel="nofollow sponsored noopener" data-step="'+x.step+'">'+esc(PT('Check price on Amazon →'))+'</a></div>' +
             '</div>';
           }).join('') + '</div>' : '') +
-          '<a class="plan-guide-link" href="'+guide+'">'+esc(all.length > prods.length ? PT('Compare all {n} picks in the guide →', {n: all.length}) : PT('Read the full guide →'))+'</a>' +
+          '<a class="plan-guide-link" href="'+guide+'">'+esc(guideText(x, all.length > prods.length ? PT('Compare all {n} picks in the guide →', {n: all.length}) : PT('Read the full guide →')))+'</a>' +
         '</div>' +
       '</div>';
     }).join('');

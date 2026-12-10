@@ -103,7 +103,7 @@ def build(lang, lang_switch, current):
             f'<span class="hdr-ico">{svg(g["icon"])}</span><span class="hdr-group-name">{esc(gl)}</span>'
             f'<span class="hdr-n">{len(lis)}</span>{svg("chev", "hdr-chev")}</button>'
             f'<ul class="hdr-list">{"".join(lis)}</ul></section>')
-    planner = '/space-planner.html'
+    planner, _ = link('space-planner', lang)  # translated planner page when one exists
     tips = '/tips-and-guides.html'
     saved = '/favorites.html'
     def cur(h):
