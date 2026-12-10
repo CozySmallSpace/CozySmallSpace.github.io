@@ -302,7 +302,7 @@
   </div>
 </footer>
 
-<script src="planner-data.js?v=2"></script>
+<script src="planner-data.js?v=3"></script>
 <script src="interactive.js?v=3"></script>
 <script>
 (function(){
@@ -452,13 +452,15 @@
       (state.priorities.length ? state.priorities.map(function(p){ return '<span>'+PLANNER_PRIORITY_LABEL[p]+'</span>'; }).join('') : '');
 
     var barsEl = document.getElementById('budget-bars');
-    barsEl.innerHTML = picks.map(function(x){
+    barsEl.innerHTML = picks.filter(function(x){ return !x.over; }).map(function(x){
       var pct = Math.max(6, Math.round((x.alloc / state.budget) * 100));
       return '<div class="bd-row">' +
         '<div class="bd-row-label"><span class="name">'+x.cat.title+'</span><span class="amount">~$'+x.alloc+'</span></div>' +
         '<div class="bd-track"><div class="bd-fill" style="width:'+pct+'%"></div></div>' +
       '</div>';
-    }).join('');
+    }).join('') +
+    (picks.leftover >= 25 ? '<p class="bd-sub" style="margin-top:10px">~$'+picks.leftover+' left over for extras or a nicer version of one pick.</p>' : '') +
+    (picks.some(function(x){ return x.over; }) ? '<p class="bd-sub" style="margin-top:10px">Some of your priorities start above this budget. We still show the best match below so you can compare.</p>' : '');
 
     var gridEl = document.getElementById('plan-grid');
     gridEl.innerHTML = picks.map(function(x){
@@ -468,7 +470,7 @@
         '<div class="plan-card-body">' +
           '<div class="plan-card-head"><h4>'+x.cat.title+'</h4><span class="plan-tag tag-'+x.cat.tag+'">'+x.cat.group+'</span></div>' +
           '<div class="plan-chips">' + chips.map(function(c){ return '<span class="plan-chip">'+c+'</span>'; }).join('') + '</div>' +
-          '<p class="plan-price">Typical range: <strong>$'+x.cat.price[0]+'–$'+x.cat.price[1]+'</strong> · suggested ~$'+x.alloc+' from your budget</p>' +
+          '<p class="plan-price">Typical range: <strong>$'+x.cat.price[0]+'–$'+x.cat.price[1]+'</strong>' + (x.over ? '' : ' · suggested ~$'+x.alloc+' from your budget') + '</p>' +
           '<a class="buy-btn" href="'+x.cat.slug+'.html">See picks →</a>' +
         '</div>' +
       '</div>';

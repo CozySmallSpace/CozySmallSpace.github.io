@@ -124,26 +124,24 @@ PLANNER_PRIORITIES.forEach(function(p){ PLANNER_PRIORITY_LABEL[p.key] = p.label;
 function plannerBuildPlan(state){
   var room = state.room, renter = state.renter, priorities = state.priorities || [], budget = state.budget || 500;
 
-  var pool = PLANNER_CATEGORIES.filter(function(c){ return !renter || c.renter; });
+  /* Only categories that suit this room (or any room) and the drilling answer */
+  var pool = PLANNER_CATEGORIES.filter(function(c){
+    return (!renter || c.renter) && (c.rooms.indexOf(room) !== -1 || c.rooms.indexOf("any") !== -1);
+  });
 
   pool = pool.map(function(c){
-    var score = 0;
-    var matchedRoom = false, matchedPriorities = [];
-    if (c.rooms.indexOf(room) !== -1) { score += 3; matchedRoom = true; }
-    else if (c.rooms.indexOf("any") !== -1) { score += 1.2; matchedRoom = true; }
+    var score = 0, matchedPriorities = [];
+    score += c.rooms.indexOf(room) !== -1 ? 3 : 1.2;
     priorities.forEach(function(p){
       if (c.priority.indexOf(p) !== -1) { score += 4; matchedPriorities.push(p); }
     });
-    var perItemBudget = budget / Math.max(priorities.length, 1);
-    var budgetFit = "ok";
-    if (c.price[0] <= perItemBudget * 1.6) { score += 1.5; }
-    else if (c.price[0] > budget) { score -= 3; budgetFit = "tight"; }
-    return {
-      cat:c, score:score, matchedRoom:matchedRoom, matchedPriorities:matchedPriorities, budgetFit:budgetFit
-    };
-  }).filter(function(x){ return x.score > 0; })
-    .sort(function(a,b){ return b.score - a.score; });
+    var over = c.price[0] > budget;
+    if (over) score -= 3;
+    else if (c.price[0] <= budget / Math.max(priorities.length, 1)) score += 1.5;
+    return { cat:c, score:score, matchedRoom:true, matchedPriorities:matchedPriorities, over:over };
+  }).sort(function(a,b){ return (b.score - a.score) || (a.cat.price[0] - b.cat.price[0]); });
 
+  /* 1) best match for each priority (even if it starts above budget: shown honestly) */
   var picks = [], used = {};
   priorities.forEach(function(p){
     for (var i=0;i<pool.length;i++){
@@ -153,24 +151,37 @@ function plannerBuildPlan(state){
       }
     }
   });
+
+  /* 2) fill up to 6 with affordable picks, as long as their starting price still fits */
+  var committed = picks.reduce(function(a,x){ return a + (x.over ? 0 : x.cat.price[0]); }, 0);
   for (var i=0;i<pool.length && picks.length < 6;i++){
     var x = pool[i];
-    if (!used[x.cat.slug]){ picks.push(x); used[x.cat.slug] = true; }
+    if (used[x.cat.slug] || x.over || x.score <= 0) continue;
+    if (picks.length >= 2 && committed + x.cat.price[0] > budget) continue;
+    picks.push(x); used[x.cat.slug] = true; committed += x.cat.price[0];
   }
-  picks = picks.slice(0,6);
 
-  /* Fallback: nothing matched at all (extreme combination) */
+  /* Fallback: nothing matched at all */
   if (picks.length === 0){
-    var fallback = PLANNER_CATEGORIES.filter(function(c){ return !renter || c.renter; }).slice(0,4);
-    picks = fallback.map(function(c){ return {cat:c, score:0, matchedRoom:false, matchedPriorities:[], budgetFit:"ok", fallback:true}; });
+    picks = PLANNER_CATEGORIES.filter(function(c){ return (!renter || c.renter) && c.price[0] <= budget; }).slice(0,4)
+      .map(function(c){ return {cat:c, score:0, matchedRoom:false, matchedPriorities:[], over:false, fallback:true}; });
   }
 
-  /* Budget allocation across picks, proportional to price midpoint */
-  var mids = picks.map(function(x){ return (x.cat.price[0]+x.cat.price[1])/2; });
-  var total = mids.reduce(function(a,b){ return a+b; }, 0) || 1;
-  picks.forEach(function(x, i){
-    x.alloc = Math.round(budget * mids[i] / total);
+  /* Budget: every affordable pick gets at least its starting price,
+     the rest is spread toward each pick's typical top price. */
+  var inBudget = picks.filter(function(x){ return !x.over; });
+  var left = budget;
+  inBudget.forEach(function(x){ x.alloc = Math.min(x.cat.price[0], left); left -= x.alloc; });
+  var room2 = inBudget.reduce(function(a,x){ return a + (x.cat.price[1] - x.alloc); }, 0);
+  if (left > 0 && room2 > 0){
+    var share = Math.min(1, left / room2);
+    inBudget.forEach(function(x){ x.alloc += Math.round((x.cat.price[1] - x.alloc) * share); });
+  }
+  picks.forEach(function(x){
+    if (x.over) x.alloc = 0;
+    x.fits = !x.over && x.alloc >= x.cat.price[0];
   });
+  picks.leftover = Math.max(0, budget - inBudget.reduce(function(a,x){ return a + x.alloc; }, 0));
 
   return picks;
 }
@@ -178,9 +189,10 @@ function plannerBuildPlan(state){
 function plannerReasonChips(x, state){
   var chips = [];
   if (x.fallback){ chips.push("Popular pick for your setup"); return chips; }
+  if (x.over) chips.push("Starts at $" + x.cat.price[0] + " (above your budget)");
   if (x.matchedRoom) chips.push("Fits a " + (PLANNER_ROOM_LABEL[state.room] || "small space").toLowerCase());
   if (state.renter && x.cat.renter) chips.push("No drilling needed");
   x.matchedPriorities.forEach(function(p){ chips.push("Matches: " + PLANNER_PRIORITY_LABEL[p]); });
-  if (x.budgetFit === "ok" && chips.length < 3) chips.push("Fits your budget");
+  if (x.fits && chips.length < 3) chips.push("Fits your budget");
   return chips.slice(0,3);
 }
