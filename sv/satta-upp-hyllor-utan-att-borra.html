@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JDT662GT5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+
+  gtag("config", "G-3JDT662GT5");
+</script>
+<!-- Affiliate link click tracking -->
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a.buy-btn');
+    if (!link) return;
+    var node = link.closest('.buy-row');
+    node = node ? node.previousElementSibling : link.previousElementSibling;
+    var prodTitle = '';
+    while (node) {
+      if (node.classList && node.classList.contains('prod-title')) {
+        prodTitle = node.textContent.replace(/\s+/g, ' ').trim();
+        break;
+      }
+      node = node.previousElementSibling;
+    }
+    if (typeof gtag === 'function') {
+      gtag('event', 'affiliate_click', {
+        item_name: prodTitle || document.title,
+        link_url: link.href,
+        page_path: location.pathname
+      });
+    }
+  }, true);
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sätta upp hyllor utan att borra: guide för hyresgäster – CozySmallSpace</title>
+<meta property="og:locale" content="sv_SE">
+<meta name="description" content="Tejpremsor, spännstänger, stege- och dörrhyllor: så sätter du upp hyllor utan att borra, vad de klarar och hur du tar bort dem utan märken.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap"></noscript>
+<link rel="stylesheet" href="/style.css?v=34">
+<link rel="canonical" href="https://cozysmallspace.org/sv/satta-upp-hyllor-utan-att-borra.html">
+<link rel="alternate" hreflang="en" href="https://cozysmallspace.org/how-to-hang-shelves-without-drilling.html">
+<link rel="alternate" hreflang="de" href="https://cozysmallspace.org/de/regale-aufhaengen-ohne-bohren.html">
+<link rel="alternate" hreflang="fr" href="https://cozysmallspace.org/fr/fixer-etagere-sans-percer-guide.html">
+<link rel="alternate" hreflang="es" href="https://cozysmallspace.org/es/como-colgar-estanterias-sin-taladrar.html">
+<link rel="alternate" hreflang="it" href="https://cozysmallspace.org/it/come-appendere-mensole-senza-forare.html">
+<link rel="alternate" hreflang="nl" href="https://cozysmallspace.org/nl/planken-ophangen-zonder-boren.html">
+<link rel="alternate" hreflang="pl" href="https://cozysmallspace.org/pl/jak-powiesic-polke-bez-wiercenia.html">
+<link rel="alternate" hreflang="sv" href="https://cozysmallspace.org/sv/satta-upp-hyllor-utan-att-borra.html">
+<link rel="alternate" hreflang="x-default" href="https://cozysmallspace.org/how-to-hang-shelves-without-drilling.html">
+<style id="lang-switch-css">
+.header-inner nav.main-nav{margin-left:auto;}
+.lang-switch{position:relative;margin-left:20px;order:3;}
+.lang-switch summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border:1px solid var(--border,#e5ddd3);border-radius:999px;font-size:13.5px;font-weight:600;line-height:1;color:var(--ink,#2b2622);background:#fff;user-select:none;white-space:nowrap;}
+.lang-switch summary::-webkit-details-marker{display:none;}
+.lang-switch summary:hover,.lang-switch[open] summary{border-color:var(--accent,#b5651d);color:var(--accent,#b5651d);}
+.lang-switch-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:1000;background:#fff;border:1px solid var(--border,#e5ddd3);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:6px;min-width:170px;display:flex;flex-direction:column;}
+.lang-switch-menu a{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:14.5px;color:var(--ink,#2b2622);}
+.lang-switch-menu a span{color:#9a8f85;font-size:12px;font-weight:600;}
+.lang-switch-menu a:hover{background:var(--bg,#faf6f1);color:var(--accent-dark,#8a4a12);}
+.lang-switch-menu a[aria-current]{font-weight:700;background:var(--bg,#faf6f1);}
+.en-mark{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;color:#9a8f85;border:1px solid #d9cfc4;border-radius:4px;padding:1px 4px;margin-left:4px;vertical-align:middle;line-height:1.2;}
+@media (min-width:641px) and (max-width:1260px){
+  .lang-switch{order:2;margin-left:auto;}
+  .header-inner nav.main-nav{order:3;margin-left:-22px;width:100%;}
+}
+@media (max-width:640px){
+  .header-inner nav.main-nav{order:4;margin-left:-16px;}
+  .lang-switch{order:2;margin-left:auto;margin-right:10px;}
+  .mobile-menu-btn{order:3;}
+  nav.main-nav>a,nav.main-nav .nav-dropdown-btn{padding-left:18px;padding-right:18px;}
+  .lang-switch summary{padding:9px 12px;font-size:14px;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://cozysmallspace.org/sv/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sätta upp hyllor utan att borra",
+      "item": "https://cozysmallspace.org/sv/satta-upp-hyllor-utan-att-borra.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Sätta upp hyllor utan att borra",
+  "description": "Tejpremsor, spännstänger, stege- och dörrhyllor: så sätter du upp hyllor utan att borra, vad de klarar och hur du tar bort dem utan märken.",
+  "url": "https://cozysmallspace.org/sv/satta-upp-hyllor-utan-att-borra.html",
+  "inLanguage": "sv",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Organization",
+    "name": "CozySmallSpace"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CozySmallSpace"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://cozysmallspace.org/sv/satta-upp-hyllor-utan-att-borra.html"
+  },
+  "image": "https://cozysmallspace.org/no-drill-wall-shelves.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hur mycket vikt klarar en hylla utan borrning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Det beror på produkten och väggen. Varje självhäftande hylla anger en maxvikt, och säkrast är att hålla sig klart under. För tunga saker är en spännstång eller fristående hylla bättre eftersom vikten går ner i golvet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fungerar självhäftande hyllor på strukturväggar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oftast inte så bra. Lim behöver en slät, ren och målad yta. På strukturfärg, tapet eller tegel är spännstång, stegehylla eller dörrhylla bättre val."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Skadar de färgen när jag flyttar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rätt borttagna släpper de flesta remsor rent. Dra fliken långsamt rakt nedåt längs väggen och använd lite värme om remsan saknar flik."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="disclosure-banner">
+  Innehåller affiliatelänkar: vi kan få en provision, utan kostnad för dig. <a href="/affiliate-disclosure.html">Läs mer</a>
+</div>
+
+<header class="site-header hdr" data-lang="sv">
+  <div class="container hdr-bar">
+    <a href="/sv/" class="logo hdr-logo"><span class="hdr-mark"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>CozySmallSpace</a>
+    <nav class="hdr-nav" aria-label="Main">
+      <button type="button" class="hdr-link hdr-mega-btn" aria-expanded="false" aria-controls="hdr-mega">Efter rum<svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a class="hdr-link" href="/gift-guides.html">Presenttips</a>
+      <a class="hdr-link" href="/sv/rumsplanerare.html">Rumsplanerare</a>
+      <a class="hdr-link" href="/tips-and-guides.html">Tips &amp; guider</a>
+    </nav>
+    <div class="hdr-actions">
+      <button type="button" class="hdr-icon hdr-search-btn" aria-label="Sök guider…"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="hdr-icon hdr-saved" href="/favorites.html" aria-label="Sparade" title="Sparade"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="hdr-count" hidden></span></a>
+      <details class="lang-switch"><summary aria-label="Language">&#127760; SV &#9662;</summary><div class="lang-switch-menu"><a href="/how-to-hang-shelves-without-drilling.html" hreflang="en" lang="en">English<span>EN</span></a><a href="/de/regale-aufhaengen-ohne-bohren.html" hreflang="de" lang="de">Deutsch<span>DE</span></a><a href="/fr/fixer-etagere-sans-percer-guide.html" hreflang="fr" lang="fr">Français<span>FR</span></a><a href="/es/como-colgar-estanterias-sin-taladrar.html" hreflang="es" lang="es">Español<span>ES</span></a><a href="/it/come-appendere-mensole-senza-forare.html" hreflang="it" lang="it">Italiano<span>IT</span></a><a href="/nl/planken-ophangen-zonder-boren.html" hreflang="nl" lang="nl">Nederlands<span>NL</span></a><a href="/pl/jak-powiesic-polke-bez-wiercenia.html" hreflang="pl" lang="pl">Polski<span>PL</span></a><a href="/sv/satta-upp-hyllor-utan-att-borra.html" hreflang="sv" lang="sv" aria-current="true">Svenska<span>SV</span></a></div></details>
+      <button type="button" class="hdr-icon hdr-burger" aria-label="Meny" aria-expanded="false" aria-controls="hdr-mega" data-close="Stäng"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="hdr-mega" id="hdr-mega" hidden>
+    <div class="container hdr-mega-inner">
+      <div class="hdr-searchrow"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" class="hdr-search" placeholder="Sök guider…" aria-label="Sök guider…" autocomplete="off"></div>
+      <div class="hdr-groups"><section class="hdr-group" data-group="living"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg></span><span class="hdr-group-name">Vardagsrum</span><span class="hdr-n">5</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/sv/liten-hornsoffa-litet-vardagsrum.html">Kompakta hörnsoffor</a></li><li><a href="/modular-convertible-sofas-small-living-rooms.html">Modulsoffor &amp; bäddsoffor <span class="en-mark" title="English">EN</span></a></li><li><a href="/sv/tv-bank-litet-vardagsrum.html">Tv-bänkar &amp; mediamöbler</a></li><li><a href="/electric-fireplace-tv-stands.html">Tv-bänkar med elektrisk eldstad <span class="en-mark" title="English">EN</span></a></li><li><a href="/washable-rugs-small-living-rooms.html">Washable Rugs <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="bedroom"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6"/><path d="M3 14h18v5"/><path d="M21 14v-1a3 3 0 0 0-3-3h-7v4"/><circle cx="7" cy="11" r="1.8"/></svg></span><span class="hdr-group-name">Sovrum</span><span class="hdr-n">6</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/sv/sang-med-forvaring-platsbesparande.html">Platssmarta sängar med förvaring</a></li><li><a href="/murphy-wall-beds-small-bedrooms.html">Väggsängar &amp; bäddskåp <span class="en-mark" title="English">EN</span></a></li><li><a href="/guest-beds-small-apartments.html">Guest Beds &amp; Sofa Beds <span class="en-mark" title="English">EN</span></a></li><li><a href="/bedroom-furniture-sets-small-apartments.html">Sovrumsset <span class="en-mark" title="English">EN</span></a></li><li><a href="/sv/garderob-litet-sovrum.html" aria-current="page">Kompakta garderober &amp; förvaringssystem</a></li><li><a href="/small-bedroom-storage-ideas.html">Förvaring i litet sovrum <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="kitchen"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v7a2 2 0 0 1-2 2v9"/><path d="M5 3v5M9 3v5"/><path d="M5 10h4"/><path d="M17 21V3c-2 0-3.5 3-3.5 7H17"/></svg></span><span class="hdr-group-name">Kök &amp; matplats</span><span class="hdr-n">5</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/kitchen-storage-small-apartments.html">Platssmart köksförvaring <span class="en-mark" title="English">EN</span></a></li><li><a href="/compact-kitchen-appliances-small-apartments.html">Compact Kitchen Appliances <span class="en-mark" title="English">EN</span></a></li><li><a href="/pantry-food-storage-small-apartments.html">Organizers för skafferiet <span class="en-mark" title="English">EN</span></a></li><li><a href="/under-sink-storage-organizers.html">Förvaring under diskbänken <span class="en-mark" title="English">EN</span></a></li><li><a href="/space-saving-dining-sets.html">Platssmarta matgrupper <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="bath"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V5.5a2 2 0 0 1 3.7-1"/><path d="M7 19l-1 2M17 19l1 2"/></svg></span><span class="hdr-group-name">Badrum &amp; tvätt</span><span class="hdr-n">2</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/small-bathroom-storage-ideas.html">Förvaring i litet badrum <span class="en-mark" title="English">EN</span></a></li><li><a href="/laundry-solutions-small-apartments.html">Tvättlösningar <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="air"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg></span><span class="hdr-group-name">Städ, luft &amp; komfort</span><span class="hdr-n">6</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/robot-vacuums-small-apartments.html">Robot Vacuums <span class="en-mark" title="English">EN</span></a></li><li><a href="/cordless-stick-vacuums-small-apartments.html">Cordless Stick Vacuums <span class="en-mark" title="English">EN</span></a></li><li><a href="/cleaning-tidying-small-apartments.html">Städbasics <span class="en-mark" title="English">EN</span></a></li><li><a href="/air-purifiers-small-apartments.html">Air Purifiers <span class="en-mark" title="English">EN</span></a></li><li><a href="/dehumidifiers-small-apartments.html">Dehumidifiers <span class="en-mark" title="English">EN</span></a></li><li><a href="/space-heaters-small-rooms.html">Space Heaters <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="studio"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="hdr-group-name">Etta &amp; hemmakontor</span><span class="hdr-n">5</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/multifunctional-furniture-studio.html">Multifunktionella möbler för etta <span class="en-mark" title="English">EN</span></a></li><li><a href="/small-space-home-office-desks.html">Skrivbord för små ytor <span class="en-mark" title="English">EN</span></a></li><li><a href="/room-dividers-studio-apartments.html">Rumsavdelare för etta <span class="en-mark" title="English">EN</span></a></li><li><a href="/dorm-room-storage-organization-ideas.html">Förvaring i studentrum <span class="en-mark" title="English">EN</span></a></li><li><a href="/smart-home-compact-tech-apartments.html">Smart hem &amp; kompakt teknik <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="entry"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M3 21h18"/><circle cx="14.5" cy="12" r="1"/></svg></span><span class="hdr-group-name">Hall &amp; balkong</span><span class="hdr-n">2</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/sv/hallbank-med-forvaring.html">Förvaringsbänkar för hallen</a></li><li><a href="/balcony-small-patio-furniture.html">Balkong- &amp; små uteplatsmöbler <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="renter"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="hdr-group-name">Utan borrning</span><span class="hdr-n">4</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/sv/vagghylla-utan-att-borra.html">Vägghyllor utan att borra</a></li><li><a href="/sv/sjalvhaftande-krokar-utan-att-borra.html">Självhäftande krokar &amp; organizers</a></li><li><a href="/sv/gardinstang-utan-att-borra.html">Gardinstänger &amp; spännstänger utan att borra</a></li><li><a href="/wall-decor-removable-art-renters.html">Väggdekor &amp; avtagbar konst <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="decor"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 7.5 8.5 5 4 5c0 4.5 3 7 8 7z"/><path d="M12 14.5c0-4 3-6.5 8-6.5 0 4-3 6.5-8 6.5z"/><path d="M8 21h8"/></svg></span><span class="hdr-group-name">Inredning, ljus &amp; växter</span><span class="hdr-n">3</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/mirrors-for-small-rooms.html">Speglar för små rum <span class="en-mark" title="English">EN</span></a></li><li><a href="/no-wiring-lighting-ideas.html">Belysning utan elinstallation <span class="en-mark" title="English">EN</span></a></li><li><a href="/indoor-plants-planters-small-apartments.html">Krukväxter &amp; krukor <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="lifestyle"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="10" r="1.8"/><circle cx="9" cy="5.5" r="1.8"/><circle cx="15" cy="5.5" r="1.8"/><circle cx="19" cy="10" r="1.8"/><path d="M12 11c-3 0-6 4-6 7a2 2 0 0 0 2 2c1.5 0 2.5-.8 4-.8s2.5.8 4 .8a2 2 0 0 0 2-2c0-3-3-7-6-7z"/></svg></span><span class="hdr-group-name">Träning &amp; husdjur</span><span class="hdr-n">2</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/home-gym-small-apartments.html">Home Gym <span class="en-mark" title="English">EN</span></a></li><li><a href="/pet-furniture-small-apartments.html">Pet Furniture <span class="en-mark" title="English">EN</span></a></li></ul></section><section class="hdr-group" data-group="gifts"><button type="button" class="hdr-group-head" aria-expanded="false"><span class="hdr-ico"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8S10.5 3.5 8 4.3 8.5 8 12 8zM12 8s1.5-4.5 4-3.7S15.5 8 12 8z"/></svg></span><span class="hdr-group-name">Presenttips</span><span class="hdr-n">3</span><svg class="hdr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="hdr-list"><li><a href="/gifts-for-renters-small-apartments.html">Julklappar för hyresgäster <span class="en-mark" title="English">EN</span></a></li><li><a href="/housewarming-gifts-small-apartments.html">Inflyttningspresenter <span class="en-mark" title="English">EN</span></a></li><li><a href="/valentines-day-gifts-cozy-home.html">Alla hjärtans dag-presenter <span class="en-mark" title="English">EN</span></a></li></ul></section></div>
+      <p class="hdr-none" hidden>Ingen guide hittades — prova ett annat ord.</p>
+      <aside class="hdr-promo">
+        <img src="/cozy-hero-2.jpg" alt="" loading="lazy" decoding="async" width="320" height="200" srcset="/webp/cozy-hero-2-480.webp 480w, /webp/cozy-hero-2-800.webp 800w, /webp/cozy-hero-2-1200.webp 1200w, /webp/cozy-hero-2-1400.webp 1400w" sizes="(max-width: 600px) 100vw, 400px">
+        <b>Osäker på vad som passar?</b>
+        <span>Svara på 4 frågor och få din inköpslista.</span>
+        <a href="/sv/rumsplanerare.html">Testa planeraren →</a>
+      </aside>
+      <div class="hdr-mlinks">
+        <a href="/gift-guides.html"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8S10.5 3.5 8 4.3 8.5 8 12 8zM12 8s1.5-4.5 4-3.7S15.5 8 12 8z"/></svg>Presenttips</a>
+        <a href="/sv/rumsplanerare.html"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Rumsplanerare</a>
+        <a href="/tips-and-guides.html"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 7.5 8.5 5 4 5c0 4.5 3 7 8 7z"/><path d="M12 14.5c0-4 3-6.5 8-6.5 0 4-3 6.5-8 6.5z"/><path d="M8 21h8"/></svg>Tips &amp; guider</a>
+        <a href="/favorites.html"><svg class="hdr-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Sparade</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="about-body">
+  <h1>Sätta upp hyllor utan att borra</h1>
+  <p class="about-tagline">Hyllor utan hål går alldeles utmärkt. Tricket är att välja metod efter väggen och det du vill ställa på hyllan.</p>
+  <div class="article-hero-wrap"><img src="/no-drill-wall-shelves.jpg" alt="Vägghylla utan borrning med böcker och växter i en liten lägenhet" class="article-hero" fetchpriority="high"><canvas class="hero-wave-sm" aria-hidden="true"></canvas></div>
+  <p>Bor du i hyresrätt är det ofta inte tillåtet, eller i alla fall inte populärt, att borra i väggarna. Det betyder inte att du måste klara dig utan hyllor. Det finns flera sätt att sätta upp hyllor helt utan borr, och varje sätt passar en viss sorts vägg och en viss vikt. Det vanligaste misstaget är att använda en metod till allt och sedan se hyllan glida ner längs väggen en vecka senare.</p>
+<h2>Börja med väggen, inte hyllan</h2>
+<p>Titta först på ytan. Självhäftande lösningar håller bäst på släta, målade väggar, kakel och glas. De har svårt på strukturfärg, tapet, rått tegel, dammig betong och väggar som målades för ungefär en vecka sedan, eftersom färgen inte har härdat helt. Har du en sådan vägg, välj direkt en lösning som står på golvet eller hänger på en dörr.</p>
+<p>Läs också hyresavtalet. Vissa tillåter små spikhål och förbjuder bara pluggar. Är du osäker lämnar metoderna nedan inga spår.</p>
+<h2>Metod 1: självhäftande hyllor för lätta saker</h2>
+<p>Självhäftande hyllor är den populäraste lösningen utan borr; vår <a href="/sv/vagghylla-utan-att-borra.html">guide till vägghyllor utan att borra</a> jämför modeller som är gjorda för att bära riktig vikt. De passar bäst för hygienartiklar, kryddor, små växter, mobilen och nycklarna. Varje produkt anger en maxvikt; se den som ett tak, inte ett mål, och håll dig klart under för ömtåliga saker.</p>
+<p>Hur du sätter upp dem betyder mer än märket. Rengör ytan med isopropylalkohol, inte med ett rengöringsmedel som lämnar en hinna. Montera i normal rumstemperatur. Tryck fast varje remsa ordentligt i ungefär trettio sekunder och vänta sedan så länge som förpackningen anger, ofta en timme, innan du ställer något på hyllan. Att hoppa över väntetiden är den vanligaste orsaken till att hyllor släpper.</p>
+<h2>Metod 2: spännstänger för tyngre förvaring</h2>
+<p>En spännstång från golv till tak sitter fast genom tryck mot golv och tak och belastar inte väggen alls. Hyllplan eller korgar fästs på stången. Den passar bra i hörn, badrum och bredvid sängen och klarar mer än tejp eftersom vikten går ner i golvet. Kontrollera att stången står rakt och stadigt innan du lastar den, och spänn den igen efter några dagar. Samma princip finns i spänngardinstänger; se vår <a href="/sv/gardinstang-utan-att-borra.html">guide till gardinstänger utan att borra</a>.</p>
+<h2>Metod 3: stegehyllor och fristående hyllor</h2>
+<p>En stegehylla som lutar mot väggen, eller en smal fristående hylla, ger känslan av vägghyllor utan någon infästning. Ställ det tyngsta längst ner och undvik platser där barn eller husdjur kan klättra. I ett litet rum, välj ett grunt djup så att gångarna förblir fria.</p>
+<h2>Metod 4: på dörrar och inne i möbler</h2>
+<p>Dörrar är ledig vertikal yta. Dörrhyllor hängs över överkanten och rymmer skor, skafferivaror eller badrumssaker. Inne i skåp fördubblar hyllinsatser och stapelbara hyllor den användbara höjden utan att röra väggen. För småsaker som nycklar, väskor och sladdar är <a href="/sv/sjalvhaftande-krokar-utan-att-borra.html">självhäftande krokar och väggorganisatörer</a> ofta bättre än en hel hylla.</p>
+<h2>Ta bort självhäftande hyllor utan skador</h2>
+<p>När du flyttar, töm hyllan först. Har remsorna en flik, dra den långsamt rakt nedåt längs väggen, inte ut mot dig; att dra utåt river färgen. För remsor utan flik mjukar lite värme från en hårtork upp limmet, och tandtråd kan dras bakom hyllan som en såg. Limrester går oftast bort med lite alkohol.</p>
+<h2>Vilken metod ska du välja?</h2>
+<p>Några lätta saker på en slät vägg: självhäftande hylla. Mer vikt eller strukturvägg: spännstång eller fristående hylla. Dörrar och garderober: dörrhyllor och insatser. Att blanda metoder i hemmet är helt normalt. Fler idéer för att göra en hyreslägenhet till din egen utan att riskera depositionen finns i vår <a href="/renter-friendly-decorating-guide.html">inredningsguide för hyresgäster</a> (på engelska).</p>
+  <div class="faq-section">
+    <h2>Vanliga frågor</h2>
+    <div class="faq-item">
+      <h3>Hur mycket vikt klarar en hylla utan borrning?</h3>
+      <p>Det beror på produkten och väggen. Varje självhäftande hylla anger en maxvikt, och säkrast är att hålla sig klart under. För tunga saker är en spännstång eller fristående hylla bättre eftersom vikten går ner i golvet.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Fungerar självhäftande hyllor på strukturväggar?</h3>
+      <p>Oftast inte så bra. Lim behöver en slät, ren och målad yta. På strukturfärg, tapet eller tegel är spännstång, stegehylla eller dörrhylla bättre val.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Skadar de färgen när jag flyttar?</h3>
+      <p>Rätt borttagna släpper de flesta remsor rent. Dra fliken långsamt rakt nedåt längs väggen och använd lite värme om remsan saknar flik.</p>
+    </div>
+  </div>
+  <div class="related-section">
+    <h2>Du kanske också gillar</h2>
+    <div class="related-grid">
+      <a href="/sv/vagghylla-utan-att-borra.html" class="related-card">Vägghyllor utan att borra som verkligen håller<span>Läs guiden &#8594;</span></a>
+      <a href="/sv/sjalvhaftande-krokar-utan-att-borra.html" class="related-card">Självhäftande krokar och väggorganisatörer<span>Läs guiden &#8594;</span></a>
+      <a href="/sv/gardinstang-utan-att-borra.html" class="related-card">Gardinstänger utan att borra<span>Läs guiden &#8594;</span></a>
+    </div>
+  </div>
+</main>
+
+<div class="newsletter-block">
+  <h3>Nya guider och erbjudanden i din inkorg</h3>
+  <p>Ingen spam: bara ett meddelande då och då när en ny guide publiceras eller vi hittar en riktig prissänkning.</p>
+  <form class="newsletter-form" action="https://formsubmit.co/ajax/albertzsoltszakacs1978@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New CozySmallSpace subscriber (SV)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="email" name="email" placeholder="du@email.se" required>
+    <button type="submit">Prenumerera</button>
+  </form>
+  <div class="newsletter-msg"></div>
+</div>
+
+<!-- sister-site -->
+<style>
+.sister-card{max-width:1180px;margin:56px auto 48px;padding:0 24px}
+.sister-card a.sc-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:0;background:#fdf0f3;border:1px solid #f0d9e0;border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 14px 40px -24px rgba(40,30,30,.35);transition:transform .2s ease,box-shadow .2s ease}
+.sister-card a.sc-in:hover{transform:translateY(-3px);box-shadow:0 22px 48px -24px rgba(40,30,30,.45)}
+.sister-card img{display:block;width:100%;height:100%;min-height:240px;max-height:320px;object-fit:cover}
+.sister-card .sc-txt{padding:32px 40px}
+.sister-card .sc-kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#b14e6c;margin:0 0 10px}
+.sister-card .sc-title{font-family:"Fraunces",Georgia,serif;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:0 0 12px;color:#2b2126;font-weight:600}
+.sister-card .sc-desc{font-size:16px;line-height:1.6;margin:0 0 20px;color:#5e4f55}
+.sister-card .sc-cta{display:inline-block;background:#b14e6c;color:#fff;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px}
+@media (max-width:760px){.sister-card a.sc-in{grid-template-columns:1fr}.sister-card img{min-height:0;max-height:220px}.sister-card .sc-txt{padding:24px 22px}}
+</style>
+<aside class="sister-card" aria-label="Vår systersajt"><a class="sc-in" href="https://glowroutinebeauty.com/sv/"><img src="/sister-glow.jpg" alt="Kvinna som gör sin hudvård vid ett soligt fönster" loading="lazy" decoding="async" width="800" height="600" srcset="/webp/sister-glow-480.webp 480w, /webp/sister-glow-800.webp 800w" sizes="(max-width: 900px) 100vw, 760px"><div class="sc-txt"><p class="sc-kick">Vår systersajt</p><p class="sc-title">GlowRoutine: skönhetsteknik &amp; egenvård, ärligt jämfört</p><p class="sc-desc">LED-masker, premiumhårverktyg, nagellampor och spa hemma, lika ärligt researchade som våra hemfynd.</p><span class="sc-cta">Besök GlowRoutine →</span></div></a></aside>
+<!-- /sister-site -->
+<footer class="site-footer footer-pro">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="/sv/" class="footer-logo">CozySmallSpace</a>
+      <p>Oberoende, hyresvänliga köpguider för små lägenheter, ettor och studentrum. Vi researchar produkterna så att du inte slösar pengar på saker som inte passar.</p>
+      <p class="footer-assoc">Som Amazon-partner tjänar CozySmallSpace på kvalificerade köp. Det avgör aldrig vilken produkt vi rekommenderar.</p>
+    </div>
+    <div>
+      <h4>Populära guider</h4>
+      <ul>
+        <li><a href="/sv/vagghylla-utan-att-borra.html">Vägghyllor utan att borra</a></li>
+        <li><a href="/murphy-wall-beds-small-bedrooms.html">Väggsängar</a></li>
+        <li><a href="/sv/liten-hornsoffa-litet-vardagsrum.html">Kompakta hörnsoffor</a></li>
+        <li><a href="/kitchen-storage-small-apartments.html">Köksförvaring</a></li>
+        <li><a href="/no-wiring-lighting-ideas.html">Belysning utan elinstallation</a></li>
+        <li><a href="/gift-guides.html">Presenttips</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>CozySmallSpace</h4>
+      <ul>
+        <li><a href="/about.html">Om oss</a></li>
+        <li><a href="/about.html#how-we-choose">Så väljer vi produkter</a></li>
+        <li><a href="/sv/rumsplanerare.html">Rumsplanerare</a></li>
+        <li><a href="/tips-and-guides.html">Tips &amp; guider</a></li>
+        <li><a href="/faq.html">Vanliga frågor</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Språk</h4>
+      <ul>
+        <li><a href="/" hreflang="en">English</a></li>
+        <li><a href="/de/" hreflang="de" class="lang-link">Deutsch</a></li>
+        <li><a href="/es/" hreflang="es" class="lang-link">Español</a></li>
+        <li><a href="/fr/" hreflang="fr" class="lang-link">Français</a></li>
+        <li><a href="/it/" hreflang="it" class="lang-link">Italiano</a></li>
+        <li><a href="/nl/" hreflang="nl" class="lang-link">Nederlands</a></li>
+        <li><a href="/pl/" hreflang="pl" class="lang-link">Polski</a></li>
+        <li><a href="/sv/" hreflang="sv" class="lang-link">Svenska</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 CozySmallSpace. Alla rättigheter förbehållna.</span>
+    <span><a href="/affiliate-disclosure.html">Information om affiliatelänkar</a> · <a href="/privacy-policy.html">Integritet</a></span>
+  </div>
+</footer>
+
+<script src="/interactive.js?v=3"></script>
+<script>
+(function(){
+  var btn = document.querySelector('.nav-dropdown-btn');
+  var menu = document.querySelector('.nav-dropdown-menu');
+  if(btn && menu){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      menu.classList.toggle('open');
+    });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      menu.classList.remove('open');
+    });
+  }
+  var mBtn = document.querySelector('.mobile-menu-btn');
+  var mNav = document.querySelector('nav.main-nav');
+  if(mBtn && mNav){
+    mBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var isOpen = mNav.classList.toggle('mobile-open');
+      mBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mBtn.innerHTML = isOpen ? '&times;' : '&#9776;';
+    });
+    mNav.addEventListener('click', function(e){ e.stopPropagation(); });
+    document.addEventListener('click', function(){
+      if(mNav.classList.contains('mobile-open')){
+        mNav.classList.remove('mobile-open');
+        mBtn.setAttribute('aria-expanded', 'false');
+        mBtn.innerHTML = '&#9776;';
+      }
+    });
+  }
+})();
+</script>
+<style>.fav-btn{display:none!important}.compare-table td:nth-child(3)::before{content:"Bäst för: "!important}</style>
+<script>
+(function(){
+  var T={"Compare": "Jämför", "Compare →": "Jämför →", "Clear": "Rensa", "Compare picks": "Jämför modeller", "Check price on Amazon →": "Se pris på Amazon →"}, SEL="valda";
+  function fix(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null);var n;
+    while((n=w.nextNode())){var t=n.nodeValue.trim();
+      if(T[t]) n.nodeValue=n.nodeValue.replace(t,T[t]);
+      else if(/^\d+ selected$/.test(t)) n.nodeValue=t.replace('selected',SEL);}
+  }
+  function run(){ document.querySelectorAll('.compare-check-wrap,.compare-bar,.compare-modal-overlay').forEach(fix); }
+  run();
+  new MutationObserver(function(ms){ms.forEach(function(m){
+    var el=m.target.nodeType===1?m.target:m.target.parentNode;
+    if(el && el.closest && el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay')) fix(el.closest('.compare-check-wrap,.compare-bar,.compare-modal-overlay'));
+    m.addedNodes && m.addedNodes.forEach(function(a){ if(a.nodeType===1 && a.matches && a.matches('.compare-modal-overlay,.compare-bar,.compare-check-wrap')) fix(a); });
+  });}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
+<script id="lang-switch-js">document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switch[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});</script>
+<script src="/header.js?v=1" defer></script>
+<script type="speculationrules" id="perf-spec">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/admin*"}}]},"eagerness":"moderate"}],"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/admin*"}}]},"eagerness":"conservative"}]}</script>
+<script id="perf-js">(function(){
+var d=document,W=window;
+function pick(el){var set=(el.getAttribute('data-bgset')||'').split(','),need=(el.offsetWidth||400)*(W.devicePixelRatio||1),best='',bw=0;
+set.forEach(function(s){var p=s.trim().split(/\s+/),w=parseInt(p[1],10);if(!p[0])return;if(!best||(bw<need&&w>bw)||(w>=need&&w<bw)){best=p[0];bw=w;}});return best;}
+var webp=(function(){try{return d.createElement('canvas').toDataURL('image/webp').indexOf('data:image/webp')===0;}catch(e){return false;}})();
+function load(el){if(el.__bg)return;el.__bg=1;var u=webp?pick(el):'';el.style.backgroundImage="url('"+(u||el.getAttribute('data-bg'))+"')";}
+var els=[].slice.call(d.querySelectorAll('[data-bgset]'));
+if('IntersectionObserver' in W){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target);}});},{rootMargin:'600px 0px'});
+els.forEach(function(el){io.observe(el);});
+d.addEventListener('scroll',function(e){var t=e.target;if(t&&t.querySelectorAll)[].forEach.call(t.querySelectorAll('[data-bgset]'),load);},true);
+}else{els.forEach(load);}
+var spec=HTMLScriptElement.supports&&HTMLScriptElement.supports('speculationrules');
+if(!spec){var done={};function pf(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.origin!==location.origin||a.pathname===location.pathname||/^\/admin/.test(a.pathname)||done[a.href])return;done[a.href]=1;var l=d.createElement('link');l.rel='prefetch';l.href=a.href;d.head.appendChild(l);}
+d.addEventListener('touchstart',pf,{passive:true,capture:true});d.addEventListener('mouseover',pf,{passive:true,capture:true});}
+})();</script>
+</body>
+</html>
