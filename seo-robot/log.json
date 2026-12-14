@@ -31,6 +31,38 @@
       "new_title": "Small Wardrobes & Compact Closets for Small Bedrooms",
       "added_faq": 2,
       "intro_changed": false
+    },
+    {
+      "date": "2026-12-14",
+      "page": "small-space-home-office-desks.html",
+      "backup": "2026-12-14_small-space-home-office-desks.html.bak",
+      "before": {
+        "clicks": 0,
+        "impressions": 73,
+        "position": 38.5,
+        "ctr": 0.0
+      },
+      "hash_after": "45dcc3853befd03c",
+      "old_title": "Best Small-Space Home Office Desks & Setups — CozySmallSpace",
+      "new_title": "Folding & Space-Saving Desks for Small Spaces",
+      "added_faq": 2,
+      "intro_changed": false
+    },
+    {
+      "date": "2026-12-14",
+      "page": "no-wiring-lighting-ideas.html",
+      "backup": "2026-12-14_no-wiring-lighting-ideas.html.bak",
+      "before": {
+        "clicks": 0,
+        "impressions": 50,
+        "position": 32.1,
+        "ctr": 0.0
+      },
+      "hash_after": "5c49f0fc1bd53348",
+      "old_title": "Best No-Wiring Lighting Ideas for Small Apartments — CozySmallSpace",
+      "new_title": "Overhead Lighting Without Wiring: Small Apartment Ideas",
+      "added_faq": 2,
+      "intro_changed": false
     }
   ]
 }
